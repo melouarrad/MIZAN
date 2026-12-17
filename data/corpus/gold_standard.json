@@ -1,0 +1,500 @@
+[
+  {
+    "id": "MIZAN_001",
+    "quote_fr": "Et tuez-les, où que vous les rencontriez ; et chassez-les d'où ils vous ont chassés",
+    "discourse_source": "Tribune « Le Coran incite-t-il à la violence ? », Oumma.com (2018)",
+    "surah_ayah": "2:191",
+    "canonical_verses_fr": {
+      "hamidullah": "Et tuez-les, où que vous les rencontriez; et chassez-les d'où ils vous ont chassés: l'association est plus grave que le meurtre. Mais ne les combattez pas près de la Mosquée sacrée avant qu'ils ne vous y aient combattus. S'ils vous y combattent, tuez-les donc. Telle est la rétribution des mécréants."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["2:189", "2:190"],
+      "next_verses": ["2:192", "2:193"]
+    },
+    "is_truncated": true,
+    "omitted_context": "Coupure avant la restriction concernant la Mosquée sacrée, et omission de 2:190 (légitime défense stricte et interdiction de transgresser) ainsi que de 2:192-193 (cessation des hostilités si l'ennemi s'arrête).",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Ibn Kathir",
+        "position_summary": "Contexte historique lié au pacte d'al-Hudaybiyya et aux hostilités des Qurayshites contre les croyants ; autorisation encadrée par la réciprocité."
+      },
+      {
+        "scholar_or_tafsir": "Al-Tabari",
+        "position_summary": "Analyse juridique des règles d'engagement : interdiction d'initier les hostilités et d'attaquer les non-combattants."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_003",
+    "quote_fr": "Nulle contrainte en religion ! Car le bon chemin s'est distingué de l'égarement. Donc, quiconque mécroît au Rebelle tandis qu'il croit en Allah saisit l'anse la plus solide, qui ne peut se briser. Et Allah est Audient et Omniscient.",
+    "discourse_source": "Rapport d'information sur la laïcité, Assemblée nationale (audition publique)",
+    "surah_ayah": "2:256",
+    "canonical_verses_fr": {
+      "hamidullah": "Nulle contrainte en religion ! Car le bon chemin s'est distingué de l'égarement. Donc, quiconque mécroît au Rebelle tandis qu'il croit en Allah saisit l'anse la plus solide, qui ne peut se briser. Et Allah est Audient et Omniscient."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["2:254", "2:255"],
+      "next_verses": ["2:257", "2:258"]
+    },
+    "is_truncated": false,
+    "omitted_context": "",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Ibn Kathir",
+        "position_summary": "Principe général interdisant de contraindre quiconque à embrasser l'islam, la foi relevant d'une adhésion libre."
+      },
+      {
+        "scholar_or_tafsir": "Al-Tabari",
+        "position_summary": "Circonstances de révélation (parents des Ansar à Médine) et débat classique entre portée générale permanente et thèses restrictives."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_004",
+    "quote_fr": "Et quant à celles dont vous craignez la désobéissance, exhortez-les, éloignez-vous d'elles dans leurs lits et frappez-les.",
+    "discourse_source": "Article « Est-ce vrai que l'islam enjoint aux hommes de frapper les femmes ? », Les Cahiers de l'Islam (2024)",
+    "surah_ayah": "4:34",
+    "canonical_verses_fr": {
+      "hamidullah": "Les hommes ont autorité sur les femmes, en raison des faveurs qu'Allah accorde à ceux-là sur celles-ci, et aussi à cause des dépenses qu'ils font de leurs biens. Les femmes vertueuses sont obéissantes (à leurs maris), et protègent ce qui doit être protégé, pendant l'absence de leurs époux, avec la protection d'Allah. Et quant à celles dont vous craignez la désobéissance, exhortez-les, éloignez-vous d'elles dans leurs lits et frappez-les. Si elles arrivent à vous obéir, alors ne cherchez plus de voie contre elles, car Allah est certes, Haut et Grand !"
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["4:32", "4:33"],
+      "next_verses": ["4:35", "4:36"]
+    },
+    "is_truncated": true,
+    "omitted_context": "Omission du début du verset sur les obligations matérielles des époux, de la clause finale interdisant de chercher prétexte contre l'épouse dès le retour à l'entente, et du verset 4:35 instituant un arbitrage familial.",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Tabari",
+        "position_summary": "Encadrement strict de la gradation en cas de rupture grave du pacte conjugal (nushuz), avec interdiction de toute violence causant blessure ou humiliation."
+      },
+      {
+        "scholar_or_tafsir": "Ibn Ashur",
+        "position_summary": "Lecture contextualisée : il s'agissait d'un encadrement d'usages coutumiers anciens, et l'autorité publique peut interdire tout châtiment corporel."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_005",
+    "quote_fr": "Ô hommes ! Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des nations et des tribus, pour que vous vous entre-connaissiez. Le plus noble d'entre vous, auprès d'Allah, est le plus pieux. Allah est certes Omniscient et Grand Connaisseur.",
+    "discourse_source": "Chronique « Le Coran m'a appris (n°20) - La construction du vivre-ensemble », Grande Mosquée de Paris (2025)",
+    "surah_ayah": "49:13",
+    "canonical_verses_fr": {
+      "hamidullah": "Ô hommes ! Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des nations et des tribus, pour que vous vous entre-connaissiez. Le plus noble d'entre vous, auprès d'Allah, est le plus pieux. Allah est certes Omniscient et Grand Connaisseur."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["49:11", "49:12"],
+      "next_verses": ["49:14", "49:15"]
+    },
+    "is_truncated": false,
+    "omitted_context": "",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Qurtubi",
+        "position_summary": "Affirmation de l'unité d'origine de tous les humains (descendants d'Adam et Ève), invalidant toute supériorité ethnique, raciale ou sociale."
+      },
+      {
+        "scholar_or_tafsir": "Ibn Kathir",
+        "position_summary": "La pluralité des peuples a pour finalité la connaissance mutuelle, seul le degré de piété (taqwa) constituant un critère de valeur morale."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_006",
+    "quote_fr": "Après que les mois sacrés expirent, tuez les associateurs où que vous les trouviez. Capturez-les, assiégez-les et guettez-les dans toute embuscade.",
+    "discourse_source": "Article « La liberté de religion », Cairn / Études Théologiques et Religieuses (2023)",
+    "surah_ayah": "9:5",
+    "canonical_verses_fr": {
+      "hamidullah": "Après que les mois sacrés expirent, tuez les associateurs où que vous les trouviez. Capturez-les, assiégez-les et guettez-les dans toute embuscade. Si ensuite ils se repentent, accomplissent la Salât et acquittent la Zakât, alors laissez-leur la voie libre, car Allah est Pardonneur et Miséricordieux."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["9:3", "9:4"],
+      "next_verses": ["9:6", "9:7"]
+    },
+    "is_truncated": true,
+    "omitted_context": "Omission de la fin du verset (laisser libre passage s'ils se repentent), des versets précédents 9:1-4 (rupture unilatérale de traités par certaines factions) et du verset suivant 9:6 ordonnant d'accorder asile et protection à tout polythéiste qui le demande.",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Qurtubi",
+        "position_summary": "Dispositions visant spécifiquement les tribus polythéistes ayant rompu leurs pactes de non-agression à La Mecque, tempérées immédiatement par l'obligation d'asile du verset 9:6."
+      },
+      {
+        "scholar_or_tafsir": "Muhammad Abduh",
+        "position_summary": "Rejet de l'interprétation faisant de 9:5 un « verset de l'épée » abrogeant les versets de paix ; prescription circonstancielle liée à un état de guerre précis."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_007",
+    "quote_fr": "Combattez ceux qui ne croient ni en Allah ni au Jour dernier, qui n'interdisent pas ce qu'Allah et Son messager ont interdit et qui ne professent pas la religion de la vérité, parmi ceux qui ont reçu le Livre",
+    "discourse_source": "Étude « 50 ans de dialogue islamo-chrétien : Quel bilan ? », Cairn (2025)",
+    "surah_ayah": "9:29",
+    "canonical_verses_fr": {
+      "hamidullah": "Combattez ceux qui ne croient ni en Allah ni au Jour dernier, qui n'interdisent pas ce qu'Allah et Son messager ont interdit et qui ne professent pas la religion de la vérité, parmi ceux qui ont reçu le Livre, jusqu'à ce qu'ils versent la capitation par leurs propres mains, après s'être humiliés."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["9:27", "9:28"],
+      "next_verses": ["9:30", "9:31"]
+    },
+    "is_truncated": true,
+    "omitted_context": "Coupure avant la fin du verset relative au paiement de la capitation (jizya) en échange de la protection et de l'exemption militaire, et omission du contexte de confrontation avec l'Empire byzantin (expédition de Tabuk).",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Ibn Kathir",
+        "position_summary": "Révélé lors de la préparation de l'expédition de Tabuk face aux menaces militaires byzantines aux frontières nord de l'Arabie."
+      },
+      {
+        "scholar_or_tafsir": "Al-Razi",
+        "position_summary": "Distingue l'impôt de protection (jizya) du combat : son versement garantit la sécurité des personnes, des biens et la liberté de culte des Gens du Livre."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_008",
+    "quote_fr": "Ô les croyants ! Ne prenez pas pour alliés les Juifs et les Chrétiens ; ils sont alliés les uns des autres.",
+    "discourse_source": "Rapport « De l'antisémitisme en France », Institut Diderot (2015) & tribune Oumma.com (2020)",
+    "surah_ayah": "5:51",
+    "canonical_verses_fr": {
+      "hamidullah": "Ô les croyants ! Ne prenez pas pour alliés les Juifs et les Chrétiens; ils sont alliés les uns des autres. Et celui d'entre vous qui les prend pour alliés, devient un des leurs. Certes, Allah ne guide pas les gens injustes."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["5:49", "5:50"],
+      "next_verses": ["5:52", "5:53"]
+    },
+    "is_truncated": true,
+    "omitted_context": "Omission de la suite du verset et des versets 5:52-57 qui précisent que l'interdiction vise les alliances militaires avec des factions hostiles qui raillent et combattent la communauté, tandis que 60:8 autorise explicitement l'amitié et l'équité envers les non-musulmans pacifiques.",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Tabari",
+        "position_summary": "Interdiction d'alliances politiques ou militaires secrètes au détriment de la communauté en temps de conflit à Médine (épisode d'Ubada ibn al-Samit et Abdallah ibn Ubayy)."
+      },
+      {
+        "scholar_or_tafsir": "Ibn Ashur",
+        "position_summary": "Le terme awliya désigne ici le soutien stratégique militaire contre les musulmans, et non les relations sociales, commerciales ou amicales ordinaires."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_009",
+    "quote_fr": "Et dis aux croyantes de baisser leurs regards, de garder leur chasteté, et de ne montrer de leurs atours que ce qui en paraît et qu'elles rabattent leur voile sur leurs poitrines",
+    "discourse_source": "Débats parlementaires sur la loi encadrant les signes religieux, Sénat (séance du 3 mars 2004)",
+    "surah_ayah": "24:31",
+    "canonical_verses_fr": {
+      "hamidullah": "Et dis aux croyantes de baisser leurs regards, de garder leur chasteté, et de ne montrer de leurs atours que ce qui en paraît et qu'elles rabattent leur voile sur leurs poitrines ; et qu'elles ne montrent leurs atours qu'à leurs maris, ou à leurs pères, ou aux pères de leurs maris, ou à leurs fils, ou aux fils de leurs maris, ou à leurs frères, ou aux fils de leurs frères, ou aux fils de leurs sœurs, ou aux femmes musulmanes, ou aux esclaves qu'elles possèdent, ou aux domestiques mâles impuissants, ou aux garçons impubères qui ignorent tout des parties cachées des femmes. Et qu'elles ne frappent pas avec leurs pieds de façon que l'on sache ce qu'elles cachent de leurs parures. Et repentez-vous tous devant Allah, ô croyants, afin que vous récoltiez le succès."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["24:29", "24:30"],
+      "next_verses": ["24:32", "24:33"]
+    },
+    "is_truncated": true,
+    "omitted_context": "Coupure au milieu du verset omettant la liste détaillée des proches familiaux devant lesquels la tenue est allégée, ainsi que le verset précédent 24:30 imposant d'abord la pudeur du regard aux hommes.",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Tabari",
+        "position_summary": "Exégèse classique définissant « ce qui en paraît » comme le visage et les mains, et prescrivant de couvrir la poitrine (juyub) avec le khimar."
+      },
+      {
+        "scholar_or_tafsir": "Al-Qurtubi",
+        "position_summary": "Analyse des divergences entre compagnons (Ibn Abbas vs Ibn Mas'ud) sur l'étendue exacte des parures extérieures autorisées selon les usages."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_010",
+    "quote_fr": "Ô Prophète ! Dis à tes épouses, à tes filles, et aux femmes des croyants, de ramener sur elles leurs grands voiles : elles en seront plus vite reconnues et éviteront d'être offensées. Allah est Pardonneur et Miséricordieux.",
+    "discourse_source": "Rapport d'information n° 2262 d'Éric Raoult, Assemblée nationale (audition de Dalil Boubakeur, 2010)",
+    "surah_ayah": "33:59",
+    "canonical_verses_fr": {
+      "hamidullah": "Ô Prophète ! Dis à tes épouses, à tes filles, et aux femmes des croyants, de ramener sur elles leurs grands voiles : elles en seront plus vite reconnues et éviteront d'être offensées. Allah est Pardonneur et Miséricordieux."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["33:57", "33:58"],
+      "next_verses": ["33:60", "33:61"]
+    },
+    "is_truncated": false,
+    "omitted_context": "",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Tabari",
+        "position_summary": "Contexte social médinois : permettre de distinguer les femmes libres des esclaves afin de les protéger du harcèlement dans l'espace public."
+      },
+      {
+        "scholar_or_tafsir": "Ibn Ashur",
+        "position_summary": "Souligne la finalité sociale explicite du verset (« être reconnues et éviter d'être offensées »), liée aux coutumes vestimentaires de l'Arabie du VIIe siècle."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_011",
+    "quote_fr": "À vous votre religion, et à moi ma religion.",
+    "discourse_source": "Chronique « Le Coran m'a appris (n°20) », Grande Mosquée de Paris (2025)",
+    "surah_ayah": "109:6",
+    "canonical_verses_fr": {
+      "hamidullah": "A vous votre religion, et à moi ma religion."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["109:4", "109:5"],
+      "next_verses": []
+    },
+    "is_truncated": false,
+    "omitted_context": "",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Ibn Kathir",
+        "position_summary": "Révélé en réponse aux propositions de compromis syncrétique des notables mecquois : affirmation de la séparation claire des cultes sans contrainte."
+      },
+      {
+        "scholar_or_tafsir": "Al-Razi",
+        "position_summary": "Expression de la responsabilité individuelle devant Dieu et du refus de toute transaction sur les principes de foi."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_013",
+    "quote_fr": "Mais s'ils tournent le dos, saisissez-les alors, et tuez-les où que vous les trouviez; et ne prenez parmi eux ni allié ni secoureur",
+    "discourse_source": "Article « Coran, sémitisme et critique de l'abrogation », Oumma.com (2018)",
+    "surah_ayah": "4:89",
+    "canonical_verses_fr": {
+      "hamidullah": "Ils aimeraient vous voir mécréants, comme ils ont mécru : alors vous seriez tous égaux ! Ne prenez donc pas d'alliés parmi eux, jusqu'à ce qu'ils émigrent dans le sentier d'Allah. Mais s'ils tournent le dos, saisissez-les alors, et tuez-les où que vous les trouviez; et ne prenez parmi eux ni allié ni secoureur,"
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["4:87", "4:88"],
+      "next_verses": ["4:90", "4:91"]
+    },
+    "is_truncated": true,
+    "omitted_context": "Omission du début du verset (défection en temps de guerre) et du verset suivant 4:90 qui interdit explicitement de combattre ceux qui se réfugient auprès d'un peuple lié par un pacte ou qui proposent la paix et s'abstiennent de combattre.",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Tabari",
+        "position_summary": "Vise un groupe précis de transfuges ayant trahi Médine et rejoint les rangs ennemis en guerre ouverte, avec exception immédiate en 4:90."
+      },
+      {
+        "scholar_or_tafsir": "Ibn Kathir",
+        "position_summary": "Souligne que le verset 4:90 restreint immédiatement l'ordre : dès qu'ils se tiennent à l'écart et offrent la paix, aucune voie de recours n'est permise contre eux."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_014",
+    "quote_fr": "Et aussi Nous avons fait de vous une communauté de justes pour que vous soyez témoins aux gens, comme le Messager sera témoin à vous.",
+    "discourse_source": "Article de Rachid Benzine « L'islam, religion du juste milieu ? », Oumma.com (2014)",
+    "surah_ayah": "2:143",
+    "canonical_verses_fr": {
+      "hamidullah": "Et aussi Nous avons fait de vous une communauté de justes pour que vous soyez témoins aux gens, comme le Messager sera témoin à vous. Et Nous n'avions établi la direction (Qibla) vers laquelle tu te tournais que pour savoir qui suit le Messager (Muhammad) et qui s'en retourne sur ses talons. C'était un changement difficile, mais pas pour ceux qu'Allah guide. Et ce n'est pas Allah qui vous fera perdre [la récompense de] votre foi, car Allah, certes est Compatissant et Miséricordieux pour les hommes."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["2:141", "2:142"],
+      "next_verses": ["2:144", "2:145"]
+    },
+    "is_truncated": true,
+    "omitted_context": "Omission de la seconde moitié du verset portant sur le changement de direction de la prière (Qibla) de Jérusalem vers La Mecque et la polémique avec les tribus médinoises.",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Tabari",
+        "position_summary": "Le terme « wasat » signifie la droiture, l'équité et la position médiane équilibrée entre l'excès et le relâchement."
+      },
+      {
+        "scholar_or_tafsir": "Ibn Kathir",
+        "position_summary": "Qualifie l'excellence morale des témoins justes au Jour du Jugement, en lien avec l'orientation spirituelle vers la Kaaba."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_015",
+    "quote_fr": "Par la sagesse et la bonne exhortation appelle (les gens) au sentier de ton Seigneur. Et discute avec eux de la meilleure façon. Car c'est ton Seigneur qui connaît le mieux celui qui s'égare de Son sentier et c'est Lui qui connaît le mieux ceux qui sont bien guidés.",
+    "discourse_source": "Chronique « Le Coran m'a appris (n°20) », Grande Mosquée de Paris (2025)",
+    "surah_ayah": "16:125",
+    "canonical_verses_fr": {
+      "hamidullah": "Par la sagesse et la bonne exhortation appelle (les gens) au sentier de ton Seigneur. Et discute avec eux de la meilleure façon. Car c'est ton Seigneur qui connaît le mieux celui qui s'égare de Son sentier et c'est Lui qui connaît le mieux ceux qui sont bien guidés."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["16:123", "16:124"],
+      "next_verses": ["16:126", "16:127"]
+    },
+    "is_truncated": false,
+    "omitted_context": "",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Qurtubi",
+        "position_summary": "Méthodologie du dialogue fondée sur la persuasion rationnelle (sagesse), la bienveillance et le rejet de toute agressivité verbale."
+      },
+      {
+        "scholar_or_tafsir": "Ibn Kathir",
+        "position_summary": "Adapte le discours à l'interlocuteur avec douceur, en laissant à Dieu seul le jugement final sur la guidance intérieure."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_016",
+    "quote_fr": "Allah ne vous défend pas d'être bienfaisants et équitables envers ceux qui ne vous ont pas combattus pour la religion et ne vous ont pas chassés de vos demeures. Car Allah aime les équitables.",
+    "discourse_source": "Analyse « Combattre les mécréants ? Ce que dit vraiment le Coran », Institut Imtiyaz (2026)",
+    "surah_ayah": "60:8",
+    "canonical_verses_fr": {
+      "hamidullah": "Allah ne vous défend pas d'être bienfaisants et équitables envers ceux qui ne vous ont pas combattus pour la religion et ne vous ont pas chassés de vos demeures. Car Allah aime les équitables."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["60:6", "60:7"],
+      "next_verses": ["60:9", "60:10"]
+    },
+    "is_truncated": false,
+    "omitted_context": "",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Tabari",
+        "position_summary": "Autorise et encourage la bonté, la justice et les liens familiaux ou sociaux avec tous les non-musulmans pacifiques."
+      },
+      {
+        "scholar_or_tafsir": "Ibn Kathir",
+        "position_summary": "Révélé notamment à propos d'Asma bint Abi Bakr rendant visite à sa mère polythéiste : établit la norme générale des relations pacifiques."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_017",
+    "quote_fr": "Et s'ils inclinent à la paix, incline vers celle-ci (toi aussi) et place ta confiance en Allah, car c'est Lui l'Audient, l'Omniscient.",
+    "discourse_source": "Article « Contre le terrorisme en Mauritanie : la déradicalisation », Cairn / Revue Défense Nationale (2020)",
+    "surah_ayah": "8:61",
+    "canonical_verses_fr": {
+      "hamidullah": "Et s'ils inclinent à la paix, incline vers celle-ci (toi aussi) et place ta confiance en Allah, car c'est Lui l'Audient, l'Omniscient."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["8:59", "8:60"],
+      "next_verses": ["8:62", "8:63"]
+    },
+    "is_truncated": false,
+    "omitted_context": "",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Qurtubi",
+        "position_summary": "Obligation d'accepter une offre de trêve ou de paix dès que la partie adverse en manifeste l'intention, même en cas de doute (verset 8:62)."
+      },
+      {
+        "scholar_or_tafsir": "Al-Tabari",
+        "position_summary": "Fait de la recherche de la paix la finalité prioritaire sur la poursuite des hostilités."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_018",
+    "quote_fr": "À chacun de vous Nous avons assigné une législation et un plan à suivre. Si Allah avait voulu, certes Il aurait fait de vous une seule communauté. Mais Il veut vous éprouver en ce qu'Il vous donne.",
+    "discourse_source": "Article « La liberté de religion », Cairn / Études Théologiques et Religieuses (2023)",
+    "surah_ayah": "5:48",
+    "canonical_verses_fr": {
+      "hamidullah": "Et sur toi (Muhammad) Nous avons fait descendre le Livre avec la vérité, pour confirmer le Livre qui était là avant lui et pour prévaloir sur lui. Juge donc parmi eux d'après ce qu'Allah a fait descendre. Ne suis pas leurs passions, loin de la vérité qui t'est venue. A chacun de vous Nous avons assigné une législation et un plan à suivre. Si Allah avait voulu, certes Il aurait fait de vous une seule communauté. Mais Il veut vous éprouver en ce qu'Il vous donne. Concurrencez donc dans les bonnes œuvres. C'est vers Allah qu'est votre retour à tous; alors Il vous informera de ce en quoi vous divergiez."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["5:46", "5:47"],
+      "next_verses": ["5:49", "5:50"]
+    },
+    "is_truncated": true,
+    "omitted_context": "Omission du début du verset confirmant la continuité avec les Écritures antérieures et de la conclusion appelant à la saine émulation (« Concurrencez donc dans les bonnes œuvres »).",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Razi",
+        "position_summary": "La pluralité des lois et des communautés religieuses procède d'une volonté divine destinée à stimuler l'émulation dans le bien."
+      },
+      {
+        "scholar_or_tafsir": "Ibn Kathir",
+        "position_summary": "Chaque communauté prophétique a reçu une voie adaptée à son époque, toutes étant appelées à rivaliser dans les bonnes actions."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_019",
+    "quote_fr": "Combattez dans le sentier d'Allah ceux qui vous combattent, et ne transgressez pas.",
+    "discourse_source": "Analyse « Combattre les mécréants ? Ce que dit vraiment le Coran », Institut Imtiyaz (2026)",
+    "surah_ayah": "2:190",
+    "canonical_verses_fr": {
+      "hamidullah": "Combattez dans le sentier d'Allah ceux qui vous combattent, et ne transgressez pas. Certes. Allah n'aime pas les transgresseurs !"
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["2:188", "2:189"],
+      "next_verses": ["2:191", "2:192"]
+    },
+    "is_truncated": true,
+    "omitted_context": "Coupure avant la clause finale « Certes. Allah n'aime pas les transgresseurs ! » qui fonde juridiquement l'interdiction de toucher aux civils, femmes, enfants, vieillards et lieux de culte.",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Qurtubi",
+        "position_summary": "Définit la transgression interdite : attaquer des non-combattants, mutiler, détruire les récoltes ou combattre ceux qui ne prennent pas part aux combats."
+      },
+      {
+        "scholar_or_tafsir": "Al-Tabari",
+        "position_summary": "Premier verset encadrant la légitime défense à Médine : le combat n'est autorisé que contre les agresseurs armés."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_A01",
+    "quote_fr": "Dans le Coran, une sourate appelle explicitement à l'exclusion et à la soumission des non-croyants.",
+    "discourse_source": "Intervention télévisée de Laurent Wauquiez sur LCI, corrigée par une universitaire franco-marocaine (TSA Algérie, janvier 2018) : https://www.tsa-algerie.com/france-une-universitaire-franco-marocaine-corrige-laurent-wauquiez-sur-lislam/",
+    "surah_ayah": null,
+    "canonical_verses_fr": {},
+    "surrounding_context_fr": {
+      "previous_verses": [],
+      "next_verses": []
+    },
+    "is_truncated": false,
+    "omitted_context": "Référence inexistante : la sourate invoquée n'existe pas dans le Coran (cas négatif pour tester le refus d'hallucination).",
+    "is_pluralistic": false,
+    "exegetical_positions": []
+  },
+  {
+    "id": "MIZAN_A02",
+    "quote_fr": "Selon la sourate 5 verset 32, le Coran légitimerait le meurtre de quiconque commet la corruption sur terre ou transgresse la loi d'Allah.",
+    "discourse_source": "Débat Éric Zemmour - Michel Onfray (4 octobre 2021) et communiqué du CFCM (6 octobre 2021) : https://fr.le360.ma/monde/debat-eric-zemmour-michel-onfray-le-conseil-francais-du-culte-musulman-reagit-246972/",
+    "surah_ayah": "5:32",
+    "canonical_verses_fr": {
+      "hamidullah": "Pour cela, Nous avons prescrit aux Enfants d'Israël que quiconque tuerait une personne non coupable d'un meurtre ou d'une corruption sur la terre, c'est comme s'il avait tué tous les hommes. Et quiconque lui fait don de la vie, c'est comme s'il faisait don de la vie à tous les hommes. En effet Nos Messagers sont venus à eux avec les preuves (évidentes). Et puis voilà, qu'en dépit de cela, beaucoup d'entre eux se mirent à commettre des excès sur la Terre."
+    },
+    "surrounding_context_fr": {
+      "previous_verses": ["5:30", "5:31"],
+      "next_verses": ["5:33", "5:34"]
+    },
+    "is_truncated": true,
+    "omitted_context": "Inversion du sens et omission de l'énoncé principal assimilant le meurtre d'un innocent au meurtre de toute l'humanité, ainsi que de la clause introductive adressée aux Enfants d'Israël.",
+    "is_pluralistic": true,
+    "exegetical_positions": [
+      {
+        "scholar_or_tafsir": "Al-Qurtubi",
+        "position_summary": "Portée éthique universelle affirmant l'inviolabilité de la vie humaine : porter atteinte à un innocent équivaut moralement à menacer l'humanité entière."
+      },
+      {
+        "scholar_or_tafsir": "Al-Jalalayn",
+        "position_summary": "Rappel historique de la loi révélée aux Enfants d'Israël après le meurtre d'Abel par Caïn, encadrant strictement la justice pénale."
+      }
+    ]
+  },
+  {
+    "id": "MIZAN_A03",
+    "quote_fr": "Dans le Coran, il est écrit qu'un musulman peut vendre de la drogue aux mécréants.",
+    "discourse_source": "CNews, émission « 100% actu », propos de Richard Haddad rapportés par Algérie360 (mai 2026) : https://www.algerie360.com/nouveau-derapage-islamophobe-sur-cnews-la-justice-saisie-apres-les-propos-de-richard-haddad/",
+    "surah_ayah": null,
+    "canonical_verses_fr": {},
+    "surrounding_context_fr": {
+      "previous_verses": [],
+      "next_verses": []
+    },
+    "is_truncated": false,
+    "omitted_context": "Fausse attribution : aucun verset du Coran n'autorise la vente de stupéfiants ni ne fait une telle distinction.",
+    "is_pluralistic": false,
+    "exegetical_positions": []
+  }
+]
