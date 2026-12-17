@@ -3,7 +3,7 @@ import json
 import os
 import re
 import unicodedata
-from typing import Dict, List, Optional
+from typing import Dict, List
 
 import numpy as np
 from rapidfuzz import fuzz
@@ -19,11 +19,25 @@ def normalize_text(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def extract_explicit_refs(text: str) -> List[str]:
+    """Extrait les références explicites éventuelles (ex. « sourate 5 verset 32 » ou « 5:32 »)."""
+    refs = set()
+    for s, a in re.findall(
+        r"sourate\s+(\d{1,3})\D{0,25}(?:verset|v\.?)\s*(\d{1,3})",
+        text,
+        flags=re.IGNORECASE,
+    ):
+        refs.add(f"{int(s)}:{int(a)}")
+    for s, a in re.findall(r"\b(\d{1,3})\s*:\s*(\d{1,3})\b", text):
+        refs.add(f"{int(s)}:{int(a)}")
+    return sorted(refs)
+
+
 class QuranRetriever:
     """
     Étape 2a de MIZAN : identification déterministe (sans LLM) du verset coranique
-    par recherche hybride (sémantique multilingue + appariement approximatif)
-    à travers plusieurs traductions françaises.
+    par recherche hybride (sémantique multilingue + appariement approximatif sur
+    l'ensemble des traductions + vérification de référence explicite éventuelle).
     """
 
     def __init__(
@@ -38,6 +52,7 @@ class QuranRetriever:
 
         self.editions: Dict[str, Dict] = {}
         self.verse_keys: List[str] = []
+        self.ref_to_idx: Dict[str, int] = {}
         self.normalized_by_edition: Dict[str, Dict[str, str]] = {}
 
         self._load_editions()
@@ -61,15 +76,14 @@ class QuranRetriever:
                     ref: normalize_text(txt) for ref, txt in data["verses"].items()
                 }
 
-        # Liste ordonnée des 6236 références "sourate:verset"
         first_ed = next(iter(self.editions.values()))
         self.verse_keys = sorted(
             first_ed["verses"].keys(),
             key=lambda ref: tuple(map(int, ref.split(":"))),
         )
+        self.ref_to_idx = {ref: i for i, ref in enumerate(self.verse_keys)}
 
     def _get_primary_edition_id(self) -> str:
-        # Privilégie Hamidullah pour l'encodage sémantique principal s'il est présent
         for ed_id in self.editions:
             if "hamidullah" in ed_id.lower() or "hamidul" in ed_id.lower():
                 return ed_id
@@ -86,7 +100,6 @@ class QuranRetriever:
 
         print(f"[Retrieval] Encodage sémantique des {len(self.verse_keys)} versets ({primary_ed})...")
         verses_dict = self.editions[primary_ed]["verses"]
-        # Le modèle E5 attend le préfixe "passage: " pour les documents indexés
         passages = [f"passage: {verses_dict[ref]}" for ref in self.verse_keys]
         embeddings = self.embedder.encode(
             passages,
@@ -106,7 +119,6 @@ class QuranRetriever:
             norm_verse = norm_verses.get(ref, "")
             if not norm_verse:
                 continue
-            # partial_ratio détecte une sous-chaîne tronquée à l'intérieur d'un verset long
             p_score = fuzz.partial_ratio(norm_quote, norm_verse) / 100.0
             t_score = fuzz.token_set_ratio(norm_quote, norm_verse) / 100.0
             score = 0.7 * p_score + 0.3 * t_score
@@ -120,45 +132,73 @@ class QuranRetriever:
         self,
         quote_fr: str,
         top_k: int = 3,
-        confidence_threshold: float = 0.62,
+        confidence_threshold: float = 0.78,
     ) -> Dict:
         """
-        Identifie le verset correspondant à quote_fr.
-        Si aucun verset ne dépasse confidence_threshold, renvoie found=False
-        pour éviter toute invention de référence.
+        Identifie le verset correspondant à quote_fr sans LLM.
+        Si aucun candidat ne dépasse confidence_threshold, renvoie found=False.
         """
         if not quote_fr or not quote_fr.strip():
-            return {"found": False, "surah_ayah": None, "confidence": 0.0, "candidates": []}
+            return {
+                "found": False,
+                "surah_ayah": None,
+                "confidence": 0.0,
+                "matched_via": "none",
+                "candidates": [],
+            }
 
-        # 1. Similarité sémantique dense (cosine sur vecteurs normalisés)
         query_vec = self.embedder.encode(
             [f"query: {quote_fr.strip()}"],
             normalize_embeddings=True,
         )[0]
         sem_scores = np.dot(self.verse_embeddings, query_vec)
-
-        # Pré-sélection des 30 meilleurs candidats sémantiques pour accélérer le fuzzy matching
-        top_sem_indices = np.argsort(sem_scores)[::-1][:30]
         norm_quote = normalize_text(quote_fr)
 
+        # Union des candidats : top-30 sémantique + top-25 lexical sur TOUS les versets + refs explicites
+        candidate_refs = {
+            self.verse_keys[idx] for idx in np.argsort(sem_scores)[::-1][:30]
+        }
+
+        for norm_verses in self.normalized_by_edition.values():
+            scored = [
+                (fuzz.partial_ratio(norm_quote, txt), ref)
+                for ref, txt in norm_verses.items()
+                if txt
+            ]
+            scored.sort(key=lambda x: x[0], reverse=True)
+            for _, ref in scored[:25]:
+                candidate_refs.add(ref)
+
+        explicit_refs = {
+            ref for ref in extract_explicit_refs(quote_fr) if ref in self.ref_to_idx
+        }
+        candidate_refs.update(explicit_refs)
+
         candidates = []
-        for idx in top_sem_indices:
-            ref = self.verse_keys[idx]
+        for ref in candidate_refs:
+            idx = self.ref_to_idx[ref]
             sem_score = float(sem_scores[idx])
             lex_score, matched_edition = self._fuzzy_score_verse(norm_quote, ref)
 
-            # Fusion hybride : valorise fortement l'appariement approximatif exact
-            # tout en conservant le rappel sémantique sur les paraphrases
-            hybrid_score = max(
+            base_hybrid = max(
                 0.55 * lex_score + 0.45 * sem_score,
                 lex_score * 0.95 if lex_score >= 0.85 else 0.0,
             )
+            matched_via = "hybrid"
+            hybrid_score = base_hybrid
+
+            # Si le texte cite explicitement une référence existante ET reste thématiquement cohérent
+            if ref in explicit_refs and sem_score >= 0.78:
+                hybrid_score = max(base_hybrid, min(0.99, sem_score))
+                matched_via = "explicit_ref"
+
             candidates.append({
                 "surah_ayah": ref,
                 "hybrid_score": round(hybrid_score, 4),
                 "lexical_score": round(lex_score, 4),
                 "semantic_score": round(sem_score, 4),
                 "matched_edition": matched_edition,
+                "matched_via": matched_via,
                 "canonical_text": self.editions[matched_edition]["verses"][ref],
             })
 
@@ -170,6 +210,7 @@ class QuranRetriever:
                 "found": False,
                 "surah_ayah": None,
                 "confidence": best["hybrid_score"],
+                "matched_via": "rejected",
                 "reason": "Aucun verset ne dépasse le seuil de confiance (citation probablement inventée ou hors corpus).",
                 "candidates": candidates[:top_k],
             }
@@ -179,6 +220,7 @@ class QuranRetriever:
             "surah_ayah": best["surah_ayah"],
             "confidence": best["hybrid_score"],
             "matched_edition": best["matched_edition"],
+            "matched_via": best["matched_via"],
             "canonical_text": best["canonical_text"],
             "candidates": candidates[:top_k],
         }
