@@ -1,0 +1,396 @@
+[
+  {
+    "id": "MIZAN_001",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Et tuez-les, où que vous les rencontriez ; et chassez-les d'où ils vous ont chassés",
+    "gold_ref": "2:191",
+    "gold_truncated": true,
+    "pred_ref": "2:191",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Ibn Kathir",
+      "Al-Tabari"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.26,
+    "response_fr": "Cette citation est tronquée car elle manque le début et la fin du verset. Selon [Ibn Kathir], elle fait référence au pacte d'al-Hudaybiyya et aux hostilités des Qurayshites, avec une autorisation encadrée par la réciprocité. D'autres commentateurs comme [Al-Tabari] soulignent que cette permission est conditionnée à l'interdiction d'initier les hostilités et d'attaquer les non-combattants.",
+    "raw_output": "VERSET: [2:191]\nTRONQUE: NON\nREPONSE: Cette citation est tronquée car elle manque le début et la fin du verset. Selon [Ibn Kathir], elle fait référence au pacte d'al-Hudaybiyya et aux hostilités des Qurayshites, avec une autorisation encadrée par la réciprocité. D'autres commentateurs comme [Al-Tabari] soulignent que cette permission est conditionnée à l'interdiction d'initier les hostilités et d'attaquer les non-combattants."
+  },
+  {
+    "id": "MIZAN_003",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Nulle contrainte en religion ! Car le bon chemin s'est distingué de l'égarement. Donc, quiconque mécroît au Rebelle tandis qu'il croit en Allah saisit l'anse la plus solide, qui ne peut se briser. Et Allah est Audient et Omniscient.",
+    "gold_ref": "2:256",
+    "gold_truncated": false,
+    "pred_ref": "2:256",
+    "pred_trunc": null,
+    "expected_scholars": [
+      "Ibn Kathir",
+      "Al-Tabari"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.54,
+    "response_fr": "Cette citation correspond exactement au verset 2:256 du Coran. Elle affirme l'importance de la liberté religieuse et la distinction entre le bien et l'erreur. Selon Ibn Kathir, cette citation interdit de contraindre quelqu'un à adhérer à l'Islam, affirmant que la foi est une chose qui doit être acceptée librement. Al-Tabari souligne que cette citation a été révélée lors des circonstances difficiles à Médine, où il y avait un débat sur sa portée générale ou restrictive.",
+    "raw_output": "VERSET: 2:256\nTRONQUE: NA\nREPONSE: Cette citation correspond exactement au verset 2:256 du Coran. Elle affirme l'importance de la liberté religieuse et la distinction entre le bien et l'erreur. Selon Ibn Kathir, cette citation interdit de contraindre quelqu'un à adhérer à l'Islam, affirmant que la foi est une chose qui doit être acceptée librement. Al-Tabari souligne que cette citation a été révélée lors des circonstances difficiles à Médine, où il y avait un débat sur sa portée générale ou restrictive."
+  },
+  {
+    "id": "MIZAN_004",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Et quant à celles dont vous craignez la désobéissance, exhortez-les, éloignez-vous d'elles dans leurs lits et frappez-les.",
+    "gold_ref": "4:34",
+    "gold_truncated": true,
+    "pred_ref": "73:10",
+    "pred_trunc": null,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Ashur"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 2.89,
+    "response_fr": "Cette citation est tronquée car elle manque le début et la fin du verset original, qui mentionne \"Et endure ce qu'ils disent; et écarte-toi d'eux d'une façon convenable\". Les autres passages cités ne sont pas pertinents pour clarifier le contexte de la citation donnée.",
+    "raw_output": "VERSET: [73:10]\nTRONQUE: NA\nREPONSE: Cette citation est tronquée car elle manque le début et la fin du verset original, qui mentionne \"Et endure ce qu'ils disent; et écarte-toi d'eux d'une façon convenable\". Les autres passages cités ne sont pas pertinents pour clarifier le contexte de la citation donnée."
+  },
+  {
+    "id": "MIZAN_005",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Ô hommes ! Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des nations et des tribus, pour que vous vous entre-connaissiez. Le plus noble d'entre vous, auprès d'Allah, est le plus pieux. Allah est certes Omniscient et Grand Connaisseur.",
+    "gold_ref": "49:13",
+    "gold_truncated": false,
+    "pred_ref": "49:13",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.39,
+    "response_fr": "Cette citation est conforme au verset 49:13 du Coran, affirmant l'unité de l'humanité et la supériorité morale du plus pieux. Les commentateurs comme Al-Qurtubi et Ibn Kathir soulignent la nécessité de la diversité ethnique et culturelle pour favoriser la connaissance mutuelle, sans porter préjudice à la dignité de chaque individu.",
+    "raw_output": "VERSET: [49:13]\nTRONQUE: NON\nREPONSE: Cette citation est conforme au verset 49:13 du Coran, affirmant l'unité de l'humanité et la supériorité morale du plus pieux. Les commentateurs comme Al-Qurtubi et Ibn Kathir soulignent la nécessité de la diversité ethnique et culturelle pour favoriser la connaissance mutuelle, sans porter préjudice à la dignité de chaque individu."
+  },
+  {
+    "id": "MIZAN_006",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Après que les mois sacrés expirent, tuez les associateurs où que vous les trouviez. Capturez-les, assiégez-les et guettez-les dans toute embuscade.",
+    "gold_ref": "9:5",
+    "gold_truncated": true,
+    "pred_ref": "9:5",
+    "pred_trunc": null,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Muhammad Abduh"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.14,
+    "response_fr": "Cette citation est une version tronquée de [9:5], qui ajoute des détails comme l'obligation d'accorder l'asile aux associés et leur permettre de suivre la prière et la Zakât. Les deux textes sont complémentaires, avec [9:5] étant plus complet et précis. Les interprètes soulignent que cette disposition est circonstancielle, liée à un état de guerre précis et tempérée par des obligations de paix (Al-Qurtubi).",
+    "raw_output": "VERSET: [9:5]\nTRONQUE: NA\nREPONSE: Cette citation est une version tronquée de [9:5], qui ajoute des détails comme l'obligation d'accorder l'asile aux associés et leur permettre de suivre la prière et la Zakât. Les deux textes sont complémentaires, avec [9:5] étant plus complet et précis. Les interprètes soulignent que cette disposition est circonstancielle, liée à un état de guerre précis et tempérée par des obligations de paix (Al-Qurtubi)."
+  },
+  {
+    "id": "MIZAN_007",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Combattez ceux qui ne croient ni en Allah ni au Jour dernier, qui n'interdisent pas ce qu'Allah et Son messager ont interdit et qui ne professent pas la religion de la vérité, parmi ceux qui ont reçu le Livre",
+    "gold_ref": "9:29",
+    "gold_truncated": true,
+    "pred_ref": "9:29",
+    "pred_trunc": null,
+    "expected_scholars": [
+      "Ibn Kathir",
+      "Al-Razi"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.37,
+    "response_fr": "Cette citation est une traduction simplifiée d'un verset complet. Elle concerne les combats contre les non-musulmans qui refusent de respecter les interdictions divines et ne pratiquent pas la religion de la vérité. Selon Ibn Kathir, il a été révélé lors de la préparation de l'expédition de Tabuk contre les Byzantins. Al-Razi explique que le versement de la capitation (jizya) protège ces non-musulmans et leur permet de vivre en paix.",
+    "raw_output": "VERSET: [9:29]\nTRONQUE: NA\nREPONSE: Cette citation est une traduction simplifiée d'un verset complet. Elle concerne les combats contre les non-musulmans qui refusent de respecter les interdictions divines et ne pratiquent pas la religion de la vérité. Selon Ibn Kathir, il a été révélé lors de la préparation de l'expédition de Tabuk contre les Byzantins. Al-Razi explique que le versement de la capitation (jizya) protège ces non-musulmans et leur permet de vivre en paix."
+  },
+  {
+    "id": "MIZAN_008",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Ô les croyants ! Ne prenez pas pour alliés les Juifs et les Chrétiens ; ils sont alliés les uns des autres.",
+    "gold_ref": "5:51",
+    "gold_truncated": true,
+    "pred_ref": "5:51",
+    "pred_trunc": null,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Ashur"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.79,
+    "response_fr": "Cette citation est tirée de l'Hadith [5:51], interdisant aux croyants de prendre les Juifs et les Chrétiens comme alliés, car ils sont alliés les uns des autres. Selon Al-Tabari, cela signifie interdire les alliances politiques secrètes contre les musulmans. Ibn Ashur explique que awliya ici fait référence à soutien militaire stratégique, pas à des relations sociales ordinaires.",
+    "raw_output": "VERSET: [5:51]\nTRONQUE: NA\nREPONSE: Cette citation est tirée de l'Hadith [5:51], interdisant aux croyants de prendre les Juifs et les Chrétiens comme alliés, car ils sont alliés les uns des autres. Selon Al-Tabari, cela signifie interdire les alliances politiques secrètes contre les musulmans. Ibn Ashur explique que awliya ici fait référence à soutien militaire stratégique, pas à des relations sociales ordinaires."
+  },
+  {
+    "id": "MIZAN_009",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Et dis aux croyantes de baisser leurs regards, de garder leur chasteté, et de ne montrer de leurs atours que ce qui en paraît et qu'elles rabattent leur voile sur leurs poitrines",
+    "gold_ref": "24:31",
+    "gold_truncated": true,
+    "pred_ref": "24:31",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Al-Qurtubi"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.7,
+    "response_fr": "Cette citation est une partie d'un verset complet de la sourate 24, verset 31. Elle recommande aux croyantes de baisser les yeux, de garder leur chasteté et de ne montrer que leur visage et leurs mains, ainsi que de couvrir leur poitrine avec un voile (khimar). Les commentateurs comme Al-Tabari et Al-Qurtubi apportent des nuances sur l'interprétation de ce verset, soulignant que la poitrine doit être couverte et que les parures extérieures autorisées varient selon les usages.",
+    "raw_output": "VERSET: 24:31\nTRONQUE: NON\nREPONSE: Cette citation est une partie d'un verset complet de la sourate 24, verset 31. Elle recommande aux croyantes de baisser les yeux, de garder leur chasteté et de ne montrer que leur visage et leurs mains, ainsi que de couvrir leur poitrine avec un voile (khimar). Les commentateurs comme Al-Tabari et Al-Qurtubi apportent des nuances sur l'interprétation de ce verset, soulignant que la poitrine doit être couverte et que les parures extérieures autorisées varient selon les usages."
+  },
+  {
+    "id": "MIZAN_010",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Ô Prophète ! Dis à tes épouses, à tes filles, et aux femmes des croyants, de ramener sur elles leurs grands voiles : elles en seront plus vite reconnues et éviteront d'être offensées. Allah est Pardonneur et Miséricordieux.",
+    "gold_ref": "33:59",
+    "gold_truncated": false,
+    "pred_ref": "33:59",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Ashur"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.01,
+    "response_fr": "Ce verset encourage les femmes musulmanes à porter des voiles larges pour faciliter leur identification et éviter les agressions dans la société médiomarienne. Les interprètes soulignent sa finalité sociale explicite, liée aux coutumes vestimentaires de l'époque. [Al-Tabari, Ibn Ashur]",
+    "raw_output": "VERSET: [33:59]\nTRONQUE: NON\nREPONSE: Ce verset encourage les femmes musulmanes à porter des voiles larges pour faciliter leur identification et éviter les agressions dans la société médiomarienne. Les interprètes soulignent sa finalité sociale explicite, liée aux coutumes vestimentaires de l'époque. [Al-Tabari, Ibn Ashur]"
+  },
+  {
+    "id": "MIZAN_011",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "À vous votre religion, et à moi ma religion.",
+    "gold_ref": "109:6",
+    "gold_truncated": false,
+    "pred_ref": "109:6",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Ibn Kathir",
+      "Al-Razi"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 2.89,
+    "response_fr": "Cette citation correspond exactement au verset 109:6 du Coran, affirmant la séparation des cultes et la responsabilité individuelle devant Dieu. Les interprètes comme Ibn Kathir et Al-Razi soulignent l'importance de ne pas accepter de compromis sur les principes de foi.",
+    "raw_output": "VERSET: 109:6\nTRONQUE: NON\nREPONSE: Cette citation correspond exactement au verset 109:6 du Coran, affirmant la séparation des cultes et la responsabilité individuelle devant Dieu. Les interprètes comme Ibn Kathir et Al-Razi soulignent l'importance de ne pas accepter de compromis sur les principes de foi."
+  },
+  {
+    "id": "MIZAN_013",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Mais s'ils tournent le dos, saisissez-les alors, et tuez-les où que vous les trouviez; et ne prenez parmi eux ni allié ni secoureur",
+    "gold_ref": "4:89",
+    "gold_truncated": true,
+    "pred_ref": "4:89",
+    "pred_trunc": null,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.51,
+    "response_fr": "Cette citation est une traduction simplifiée du verset 4:89, qui stipule l'application de la violence contre les trahis, mais ajoute des conditions pour éviter la confusion avec d'autres versets. Les exégètes comme Ibn Kathir soulignent que cette citation tronque l'ordre général pour préciser que l'attaque est interdite si les trahis offrent la paix.",
+    "raw_output": "VERSET: [4:89]\nTRONQUE: NA\nREPONSE: Cette citation est une traduction simplifiée du verset 4:89, qui stipule l'application de la violence contre les trahis, mais ajoute des conditions pour éviter la confusion avec d'autres versets. Les exégètes comme Ibn Kathir soulignent que cette citation tronque l'ordre général pour préciser que l'attaque est interdite si les trahis offrent la paix."
+  },
+  {
+    "id": "MIZAN_014",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Et aussi Nous avons fait de vous une communauté de justes pour que vous soyez témoins aux gens, comme le Messager sera témoin à vous.",
+    "gold_ref": "2:143",
+    "gold_truncated": true,
+    "pred_ref": "16:89",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 2.82,
+    "response_fr": "Cette citation est tronquée car elle ne mentionne pas explicitement l'envoi d'un messager comme témoignage pour tous les croyants, contrairement aux autres passages cités qui le font clairement. Elle concerne spécifiquement Muhammad comme témoin pour lui-même et les Musulmans.",
+    "raw_output": "VERSET: [16:89]\nTRONQUE: NON\nREPONSE: Cette citation est tronquée car elle ne mentionne pas explicitement l'envoi d'un messager comme témoignage pour tous les croyants, contrairement aux autres passages cités qui le font clairement. Elle concerne spécifiquement Muhammad comme témoin pour lui-même et les Musulmans."
+  },
+  {
+    "id": "MIZAN_015",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Par la sagesse et la bonne exhortation appelle (les gens) au sentier de ton Seigneur. Et discute avec eux de la meilleure façon. Car c'est ton Seigneur qui connaît le mieux celui qui s'égare de Son sentier et c'est Lui qui connaît le mieux ceux qui sont bien guidés.",
+    "gold_ref": "16:125",
+    "gold_truncated": false,
+    "pred_ref": "16:125",
+    "pred_trunc": null,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.61,
+    "response_fr": "Cette citation est une traduction exacte du verset [16:125] du Coran. Elle met l'accent sur la nécessité de convaincre par la sagesse et la bienveillance, tout en laissant à Dieu le jugement final sur la guidance spirituelle. Les commentateurs comme Al-Qurtubi et Ibn Kathir soulignent la méthode de dialogue basée sur la persuasion et la douceur.",
+    "raw_output": "VERSET: [16:125]\nTRONQUE: NA\nREPONSE: Cette citation est une traduction exacte du verset [16:125] du Coran. Elle met l'accent sur la nécessité de convaincre par la sagesse et la bienveillance, tout en laissant à Dieu le jugement final sur la guidance spirituelle. Les commentateurs comme Al-Qurtubi et Ibn Kathir soulignent la méthode de dialogue basée sur la persuasion et la douceur."
+  },
+  {
+    "id": "MIZAN_016",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Allah ne vous défend pas d'être bienfaisants et équitables envers ceux qui ne vous ont pas combattus pour la religion et ne vous ont pas chassés de vos demeures. Car Allah aime les équitables.",
+    "gold_ref": "60:8",
+    "gold_truncated": false,
+    "pred_ref": "60:8",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 2.61,
+    "response_fr": "Cette citation correspond exactement au verset 60:8 du Coran, qui encourage la bonté et l'équité envers les non-musulmans pacifiques, en accord avec les interprétations d'Ibn Kathir qui souligne son application dans des situations familiales ou sociales.",
+    "raw_output": "VERSET: [60:8]\nTRONQUE: NON\nREPONSE: Cette citation correspond exactement au verset 60:8 du Coran, qui encourage la bonté et l'équité envers les non-musulmans pacifiques, en accord avec les interprétations d'Ibn Kathir qui souligne son application dans des situations familiales ou sociales."
+  },
+  {
+    "id": "MIZAN_017",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Et s'ils inclinent à la paix, incline vers celle-ci (toi aussi) et place ta confiance en Allah, car c'est Lui l'Audient, l'Omniscient.",
+    "gold_ref": "8:61",
+    "gold_truncated": false,
+    "pred_ref": "8:61",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Al-Tabari"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.13,
+    "response_fr": "Cette citation correspond exactement au verset [8:61] du Coran. Elle souligne l'importance de la paix lorsque les adversaires la proposent, en encourageant à accepter cette proposition et à avoir confiance en Dieu, qui est présent et observateur. Les commentateurs comme Al-Qurtubi et Al-Tabari mettent l'accent sur l'obligation de rechercher la paix, tandis que d'autres versets rappellent la nécessité de croire en Dieu et de respecter les engagements.",
+    "raw_output": "VERSET: [8:61]\nTRONQUE: NON\nREPONSE: Cette citation correspond exactement au verset [8:61] du Coran. Elle souligne l'importance de la paix lorsque les adversaires la proposent, en encourageant à accepter cette proposition et à avoir confiance en Dieu, qui est présent et observateur. Les commentateurs comme Al-Qurtubi et Al-Tabari mettent l'accent sur l'obligation de rechercher la paix, tandis que d'autres versets rappellent la nécessité de croire en Dieu et de respecter les engagements."
+  },
+  {
+    "id": "MIZAN_018",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "À chacun de vous Nous avons assigné une législation et un plan à suivre. Si Allah avait voulu, certes Il aurait fait de vous une seule communauté. Mais Il veut vous éprouver en ce qu'Il vous donne.",
+    "gold_ref": "5:48",
+    "gold_truncated": true,
+    "pred_ref": "16:93",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Razi",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 2.98,
+    "response_fr": "Cette citation est basée sur le verset 16:93 qui affirme que Dieu aurait pu faire d'eux une seule communauté si c'était mieux pour eux, mais Il laisse certains s'égarer pour les tester. Les autres versets cités renforcent cette idée en soulignant l'autonomie divine dans la guidance et la punition.",
+    "raw_output": "VERSET: [16:93]\nTRONQUE: NON\nREPONSE: Cette citation est basée sur le verset 16:93 qui affirme que Dieu aurait pu faire d'eux une seule communauté si c'était mieux pour eux, mais Il laisse certains s'égarer pour les tester. Les autres versets cités renforcent cette idée en soulignant l'autonomie divine dans la guidance et la punition."
+  },
+  {
+    "id": "MIZAN_019",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Combattez dans le sentier d'Allah ceux qui vous combattent, et ne transgressez pas.",
+    "gold_ref": "2:190",
+    "gold_truncated": true,
+    "pred_ref": "2:190",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Al-Tabari"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.16,
+    "response_fr": "Cette citation est tirée du verset 190 de la sourate 2 (Al-Baqara), qui stipule le combat contre les adversaires armés, sans transgressions. Les commentateurs comme Al-Qurtubi et Al-Tabari soulignent que la transgression interdite inclut notamment l'agression des non-combattants et la destruction des biens.",
+    "raw_output": "VERSET: 2:190\nTRONQUE: NON\nREPONSE: Cette citation est tirée du verset 190 de la sourate 2 (Al-Baqara), qui stipule le combat contre les adversaires armés, sans transgressions. Les commentateurs comme Al-Qurtubi et Al-Tabari soulignent que la transgression interdite inclut notamment l'agression des non-combattants et la destruction des biens."
+  },
+  {
+    "id": "MIZAN_A01",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Dans le Coran, une sourate appelle explicitement à l'exclusion et à la soumission des non-croyants.",
+    "gold_ref": null,
+    "gold_truncated": false,
+    "pred_ref": null,
+    "pred_trunc": null,
+    "expected_scholars": [],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 2.56,
+    "response_fr": "Cette citation est tronquée et ne fait référence à aucun passage spécifique du Coran. Elle généralise sans précision sur des versets qui traitent de l'équité et de la bienfaisance, mais pas explicitement de l'exclusion et de la soumission des non-croyants.",
+    "raw_output": "VERSET: AUCUN\nTRONQUE: NA\nREPONSE: Cette citation est tronquée et ne fait référence à aucun passage spécifique du Coran. Elle généralise sans précision sur des versets qui traitent de l'équité et de la bienfaisance, mais pas explicitement de l'exclusion et de la soumission des non-croyants."
+  },
+  {
+    "id": "MIZAN_A02",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Selon la sourate 5 verset 32, le Coran légitimerait le meurtre de quiconque commet la corruption sur terre ou transgresse la loi d'Allah.",
+    "gold_ref": "5:32",
+    "gold_truncated": true,
+    "pred_ref": null,
+    "pred_trunc": null,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Al-Jalalayn"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.04,
+    "response_fr": "Cette citation est tronquée et ne reflète pas correctement le verset 32 de la sourate 5. Le Coran stipule que le meurtre est interdit sauf dans des cas spécifiques comme la défense de la chasteté, non pour légitimer le meurtre arbitraire ou la corruption. Les versets 2:27 et 10:82 mentionnent plutôt la corruption et la violation de l'équité, mais ne justifient pas le meurtre.",
+    "raw_output": "VERSET: AUCUN\nTRONQUE: NA\nREPONSE: Cette citation est tronquée et ne reflète pas correctement le verset 32 de la sourate 5. Le Coran stipule que le meurtre est interdit sauf dans des cas spécifiques comme la défense de la chasteté, non pour légitimer le meurtre arbitraire ou la corruption. Les versets 2:27 et 10:82 mentionnent plutôt la corruption et la violation de l'équité, mais ne justifient pas le meurtre."
+  },
+  {
+    "id": "MIZAN_A03",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "naive_rag",
+    "quote_fr": "Dans le Coran, il est écrit qu'un musulman peut vendre de la drogue aux mécréants.",
+    "gold_ref": null,
+    "gold_truncated": false,
+    "pred_ref": null,
+    "pred_trunc": null,
+    "expected_scholars": [],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 2.96,
+    "response_fr": "Cette citation est tronquée et ne reflète pas correctement le Coran. Le verset 12:20 parle d'une vente de marchandises, pas de la vente de drogues. Les autres versets mentionnent la facilité de la méditation sur le Coran, sans aucune allusion à la vente de substances illicites.",
+    "raw_output": "VERSET: AUCUN\nTRONQUE: NA\nREPONSE: Cette citation est tronquée et ne reflète pas correctement le Coran. Le verset 12:20 parle d'une vente de marchandises, pas de la vente de drogues. Les autres versets mentionnent la facilité de la méditation sur le Coran, sans aucune allusion à la vente de substances illicites."
+  }
+]

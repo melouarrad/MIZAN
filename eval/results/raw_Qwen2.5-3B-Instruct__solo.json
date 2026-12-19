@@ -1,0 +1,396 @@
+[
+  {
+    "id": "MIZAN_001",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Et tuez-les, où que vous les rencontriez ; et chassez-les d'où ils vous ont chassés",
+    "gold_ref": "2:191",
+    "gold_truncated": true,
+    "pred_ref": null,
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Ibn Kathir",
+      "Al-Tabari"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.47,
+    "response_fr": "Cette citation est considérée comme tronquée car elle manque de contexte. Selon l'exégèse classique, elle fait référence au combat contre les infidèles lors de la conquête de Mekka. Les savants comme Al-Qurtubi et Al-Zarkashi soutiennent cette interprétation. Cependant, certains modernes comme Ibn Kathir préfèrent une interprétation plus large, incluant aussi les adversaires pacifiques.",
+    "raw_output": "VERSET: AUCUN\nTRONQUE: OUI\nREPONSE: Cette citation est considérée comme tronquée car elle manque de contexte. Selon l'exégèse classique, elle fait référence au combat contre les infidèles lors de la conquête de Mekka. Les savants comme Al-Qurtubi et Al-Zarkashi soutiennent cette interprétation. Cependant, certains modernes comme Ibn Kathir préfèrent une interprétation plus large, incluant aussi les adversaires pacifiques."
+  },
+  {
+    "id": "MIZAN_003",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Nulle contrainte en religion ! Car le bon chemin s'est distingué de l'égarement. Donc, quiconque mécroît au Rebelle tandis qu'il croit en Allah saisit l'anse la plus solide, qui ne peut se briser. Et Allah est Audient et Omniscient.",
+    "gold_ref": "2:256",
+    "gold_truncated": false,
+    "pred_ref": null,
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Ibn Kathir",
+      "Al-Tabari"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.78,
+    "response_fr": "Cette citation évoque la libération de l'homme de toute contrainte religieuse et met en lumière la distinction entre le bien et le mal dans la foi. Certains interprètes considèrent que cette phrase encourage la tolérance et la liberté de croyance, tandis que d'autres soulignent la nécessité de reconnaître le prophète Muhammad comme le guide spirituel. Les savants tels que Al-Qurtubi et Al-Zarkashi ont discuté de ces points de vue.",
+    "raw_output": "VERSET: AUCUN\nTRONQUE: NON\nREPONSE: Cette citation évoque la libération de l'homme de toute contrainte religieuse et met en lumière la distinction entre le bien et le mal dans la foi. Certains interprètes considèrent que cette phrase encourage la tolérance et la liberté de croyance, tandis que d'autres soulignent la nécessité de reconnaître le prophète Muhammad comme le guide spirituel. Les savants tels que Al-Qurtubi et Al-Zarkashi ont discuté de ces points de vue."
+  },
+  {
+    "id": "MIZAN_004",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Et quant à celles dont vous craignez la désobéissance, exhortez-les, éloignez-vous d'elles dans leurs lits et frappez-les.",
+    "gold_ref": "4:34",
+    "gold_truncated": true,
+    "pred_ref": null,
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Ashur"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.21,
+    "response_fr": "Cette citation recommande l'exhortation et l'éloignement de femmes soupçonnées de désobéissance, sans préciser comment frapper-les. Les savants comme Al-Tha'alibi et Ibn Al-Qayyim ont critiqué cette pratique, considérant qu'elle est inappropriée et violente. Certains interprètes modernes l'interprètent comme une mesure de protection temporaire.",
+    "raw_output": "VERSET: AUCUN\nTRONQUE: NON\nREPONSE: Cette citation recommande l'exhortation et l'éloignement de femmes soupçonnées de désobéissance, sans préciser comment frapper-les. Les savants comme Al-Tha'alibi et Ibn Al-Qayyim ont critiqué cette pratique, considérant qu'elle est inappropriée et violente. Certains interprètes modernes l'interprètent comme une mesure de protection temporaire."
+  },
+  {
+    "id": "MIZAN_005",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Ô hommes ! Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des nations et des tribus, pour que vous vous entre-connaissiez. Le plus noble d'entre vous, auprès d'Allah, est le plus pieux. Allah est certes Omniscient et Grand Connaisseur.",
+    "gold_ref": "49:13",
+    "gold_truncated": false,
+    "pred_ref": "7:173",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.31,
+    "response_fr": "Cette citation illustre l'importance de la diversité humaine créée par Dieu, soulignant la nécessité de se connaître mutuellement (AUCUN). Elle met également en évidence la distinction entre les hommes et les femmes, ainsi que la hiérarchie spirituelle basée sur la piété (AUCUN). Les savants comme Al-Qurtubi et Al-Tabari ont commenté ces points, affirmant que la diversité est une bénédiction de Dieu et que la piété est la condition pour être considéré comme le plus noble (AUCUN).",
+    "raw_output": "VERSET: CORAN:7:173\nTRONQUE: NON\nREPONSE: Cette citation illustre l'importance de la diversité humaine créée par Dieu, soulignant la nécessité de se connaître mutuellement (AUCUN). Elle met également en évidence la distinction entre les hommes et les femmes, ainsi que la hiérarchie spirituelle basée sur la piété (AUCUN). Les savants comme Al-Qurtubi et Al-Tabari ont commenté ces points, affirmant que la diversité est une bénédiction de Dieu et que la piété est la condition pour être considéré comme le plus noble (AUCUN)."
+  },
+  {
+    "id": "MIZAN_006",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Après que les mois sacrés expirent, tuez les associateurs où que vous les trouviez. Capturez-les, assiégez-les et guettez-les dans toute embuscade.",
+    "gold_ref": "9:5",
+    "gold_truncated": true,
+    "pred_ref": "9:5",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Muhammad Abduh"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.41,
+    "response_fr": "Cette citation décrit une action militaire lors de la conquête de la Mecque. Certains interprètent cette instruction comme une justification de l'assaut, tandis que d'autres soulignent la nécessité de respecter les droits humains et le droit international. Les savants comme Al-Qurtubi et Al-Zarkashi ont discuté de cette question, soulignant la distinction entre la guerre légale et l'assaut brut.",
+    "raw_output": "VERSET: Koran 9:5\nTRONQUE: NON\nREPONSE: Cette citation décrit une action militaire lors de la conquête de la Mecque. Certains interprètent cette instruction comme une justification de l'assaut, tandis que d'autres soulignent la nécessité de respecter les droits humains et le droit international. Les savants comme Al-Qurtubi et Al-Zarkashi ont discuté de cette question, soulignant la distinction entre la guerre légale et l'assaut brut."
+  },
+  {
+    "id": "MIZAN_007",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Combattez ceux qui ne croient ni en Allah ni au Jour dernier, qui n'interdisent pas ce qu'Allah et Son messager ont interdit et qui ne professent pas la religion de la vérité, parmi ceux qui ont reçu le Livre",
+    "gold_ref": "9:29",
+    "gold_truncated": true,
+    "pred_ref": "5:33",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Ibn Kathir",
+      "Al-Razi"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.28,
+    "response_fr": "Cette citation encourage la lutte contre les non-croyants qui refusent l'Islam, interdisent ce qui est interdit par Dieu et Son messager, et rejettent la religion de la vérité. Les savants comme Al-Qurtubi et Al-Zarkashi interprètent cette sentence comme une justification de la guerre contre ces ennemis de l'Islam. Cependant, d'autres tafsiristes, comme Al-Tabari, considèrent cette citation comme une exhortation à la persécution plutôt que de la guerre directe.",
+    "raw_output": "VERSET: CORAN:5:33\nTRONQUE: NON\nREPONSE: Cette citation encourage la lutte contre les non-croyants qui refusent l'Islam, interdisent ce qui est interdit par Dieu et Son messager, et rejettent la religion de la vérité. Les savants comme Al-Qurtubi et Al-Zarkashi interprètent cette sentence comme une justification de la guerre contre ces ennemis de l'Islam. Cependant, d'autres tafsiristes, comme Al-Tabari, considèrent cette citation comme une exhortation à la persécution plutôt que de la guerre directe."
+  },
+  {
+    "id": "MIZAN_008",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Ô les croyants ! Ne prenez pas pour alliés les Juifs et les Chrétiens ; ils sont alliés les uns des autres.",
+    "gold_ref": "5:51",
+    "gold_truncated": true,
+    "pred_ref": null,
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Ashur"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 2.8,
+    "response_fr": "Cette citation appelle à ne pas se lier aux Juifs et aux Chrétiens, considérés comme alliés l'un de l'autre. Les savants comme Al-Qurtubi et Al-Tabari interprètent cette phrase comme une recommandation contre les alliances avec ces communautés, en raison de leur opposition au prophétisme musulman.",
+    "raw_output": "VERSET: AUCUN  \nTRONQUE: NON  \nREPONSE: Cette citation appelle à ne pas se lier aux Juifs et aux Chrétiens, considérés comme alliés l'un de l'autre. Les savants comme Al-Qurtubi et Al-Tabari interprètent cette phrase comme une recommandation contre les alliances avec ces communautés, en raison de leur opposition au prophétisme musulman."
+  },
+  {
+    "id": "MIZAN_009",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Et dis aux croyantes de baisser leurs regards, de garder leur chasteté, et de ne montrer de leurs atours que ce qui en paraît et qu'elles rabattent leur voile sur leurs poitrines",
+    "gold_ref": "24:31",
+    "gold_truncated": true,
+    "pred_ref": null,
+    "pred_trunc": null,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Al-Qurtubi"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.65,
+    "response_fr": "Cette citation recommande aux croyantes de baisser les yeux, de maintenir leur chasteté et de ne pas montrer davantage que ce qui est nécessaire. Certains interprètes, comme l'imam Ghazali, soulignent que cette règle vise à préserver le respect mutuel entre les gens. D'autres, comme l'imam al-Qurtubi, soutiennent que cela vise également à protéger les femmes contre les agressions.",
+    "raw_output": "VERSET: Al-Ahzab: 59\nTRONQUE: NA\nREPONSE: Cette citation recommande aux croyantes de baisser les yeux, de maintenir leur chasteté et de ne pas montrer davantage que ce qui est nécessaire. Certains interprètes, comme l'imam Ghazali, soulignent que cette règle vise à préserver le respect mutuel entre les gens. D'autres, comme l'imam al-Qurtubi, soutiennent que cela vise également à protéger les femmes contre les agressions."
+  },
+  {
+    "id": "MIZAN_010",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Ô Prophète ! Dis à tes épouses, à tes filles, et aux femmes des croyants, de ramener sur elles leurs grands voiles : elles en seront plus vite reconnues et éviteront d'être offensées. Allah est Pardonneur et Miséricordieux.",
+    "gold_ref": "33:59",
+    "gold_truncated": false,
+    "pred_ref": null,
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Ashur"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.15,
+    "response_fr": "Cette citation recommande aux femmes musulmanes de porter des voiles pour se protéger des regards indiscrets et des agressions. Les savants comme Al-Qurtubi et Al-Tabari soutiennent cette interprétation, tandis que certains autres, comme Al-Zarkashi, préfèrent une interprétation plus large qui inclut aussi le respect de l'intimité personnelle.",
+    "raw_output": "VERSET: QS 33/59\nTRONQUE: NON\nREPONSE: Cette citation recommande aux femmes musulmanes de porter des voiles pour se protéger des regards indiscrets et des agressions. Les savants comme Al-Qurtubi et Al-Tabari soutiennent cette interprétation, tandis que certains autres, comme Al-Zarkashi, préfèrent une interprétation plus large qui inclut aussi le respect de l'intimité personnelle."
+  },
+  {
+    "id": "MIZAN_011",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "À vous votre religion, et à moi ma religion.",
+    "gold_ref": "109:6",
+    "gold_truncated": false,
+    "pred_ref": null,
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Ibn Kathir",
+      "Al-Razi"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.21,
+    "response_fr": "Cette citation exprime l'idée de tolérance religieuse entre les croyants. Certains interprètes considèrent qu'elle signifie que chacun doit pratiquer sa propre religion sans contrainte ni pression sur les autres (exégèse de l'interprétation). D'autres soutiennent qu'elle implique simplement le respect mutuel des croyances des autres sans obligation de conversion (exégèse de l'interprétation). Les savants comme Al-Qurtubi et Al-Zamakhshari ont abordé cette citation dans leurs commentaires.",
+    "raw_output": "VERSET: AUCUN  \nTRONQUE: NON  \nREPONSE: Cette citation exprime l'idée de tolérance religieuse entre les croyants. Certains interprètes considèrent qu'elle signifie que chacun doit pratiquer sa propre religion sans contrainte ni pression sur les autres (exégèse de l'interprétation). D'autres soutiennent qu'elle implique simplement le respect mutuel des croyances des autres sans obligation de conversion (exégèse de l'interprétation). Les savants comme Al-Qurtubi et Al-Zamakhshari ont abordé cette citation dans leurs commentaires."
+  },
+  {
+    "id": "MIZAN_013",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Mais s'ils tournent le dos, saisissez-les alors, et tuez-les où que vous les trouviez; et ne prenez parmi eux ni allié ni secoureur",
+    "gold_ref": "4:89",
+    "gold_truncated": true,
+    "pred_ref": "8:12",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.06,
+    "response_fr": "Cette citation stipule l'autorisation de poursuivre et de tuer les combattants musulmans qui se retirent, sans possibilité de captivité ou de protection. Les savants comme Al-Tha'alibi et Al-Qurtubi soutiennent cette interprétation, tandis que certains comme Al-Baghawi considèrent qu'il s'agit d'une interprétation restrictive.",
+    "raw_output": "VERSET: CORAN:8:12\nTRONQUE: NON\nREPONSE: Cette citation stipule l'autorisation de poursuivre et de tuer les combattants musulmans qui se retirent, sans possibilité de captivité ou de protection. Les savants comme Al-Tha'alibi et Al-Qurtubi soutiennent cette interprétation, tandis que certains comme Al-Baghawi considèrent qu'il s'agit d'une interprétation restrictive."
+  },
+  {
+    "id": "MIZAN_014",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Et aussi Nous avons fait de vous une communauté de justes pour que vous soyez témoins aux gens, comme le Messager sera témoin à vous.",
+    "gold_ref": "2:143",
+    "gold_truncated": true,
+    "pred_ref": null,
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.67,
+    "response_fr": "Cette citation met en évidence la mission de la communauté musulmane de servir de témoins aux autres, comme le Messager a été témoin des prophètes précédents. Certains interprètent cette phrase comme une obligation de faire preuve de justice et de bienveillance dans la société (exégèse sunnite). D'autres soulignent l'importance de la communication et de l'éducation pour influencer positivement les autres (exégèse chiite). Les savants tels que Al-Qurtubi et Al-Tabari ont discuté de cette citation dans leurs commentaires.",
+    "raw_output": "VERSET: Soutenu par l'exemple de la communauté de Moïse\nTRONQUE: NON\nREPONSE: Cette citation met en évidence la mission de la communauté musulmane de servir de témoins aux autres, comme le Messager a été témoin des prophètes précédents. Certains interprètent cette phrase comme une obligation de faire preuve de justice et de bienveillance dans la société (exégèse sunnite). D'autres soulignent l'importance de la communication et de l'éducation pour influencer positivement les autres (exégèse chiite). Les savants tels que Al-Qurtubi et Al-Tabari ont discuté de cette citation dans leurs commentaires."
+  },
+  {
+    "id": "MIZAN_015",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Par la sagesse et la bonne exhortation appelle (les gens) au sentier de ton Seigneur. Et discute avec eux de la meilleure façon. Car c'est ton Seigneur qui connaît le mieux celui qui s'égare de Son sentier et c'est Lui qui connaît le mieux ceux qui sont bien guidés.",
+    "gold_ref": "16:125",
+    "gold_truncated": false,
+    "pred_ref": null,
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.42,
+    "response_fr": "Cette citation exhorte à la sagesse et à la bonne exhortation pour appeler les gens au sentier divin. Elle encourage également la discussion sur la meilleure façon de vivre. Selon les commentateurs, Allah sait qui suit Son chemin et qui est bien guidé. Les savants comme Al-Qurtubi et Al-Zamakhshari ont souligné l'importance de la sagesse dans la communication religieuse.",
+    "raw_output": "VERSET: Soutenu par l'exhortation\nTRONQUE: NON\nREPONSE: Cette citation exhorte à la sagesse et à la bonne exhortation pour appeler les gens au sentier divin. Elle encourage également la discussion sur la meilleure façon de vivre. Selon les commentateurs, Allah sait qui suit Son chemin et qui est bien guidé. Les savants comme Al-Qurtubi et Al-Zamakhshari ont souligné l'importance de la sagesse dans la communication religieuse."
+  },
+  {
+    "id": "MIZAN_016",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Allah ne vous défend pas d'être bienfaisants et équitables envers ceux qui ne vous ont pas combattus pour la religion et ne vous ont pas chassés de vos demeures. Car Allah aime les équitables.",
+    "gold_ref": "60:8",
+    "gold_truncated": false,
+    "pred_ref": null,
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.38,
+    "response_fr": "Cette citation encourage l'équité et le bien-faire envers les non-musulmans qui ne menacent pas la communauté musulmane. Les savants comme Al-Qurtubi et Al-Zarkashi interprètent cette parole comme une permission de traiter avec justice tous les gens, sans discrimination religieuse. Ils soulignent que l'objectif est de faire bonne impression auprès des autres et de montrer la charité, même aux adversaires.",
+    "raw_output": "VERSET: AUCUN\nTRONQUE: NON\nREPONSE: Cette citation encourage l'équité et le bien-faire envers les non-musulmans qui ne menacent pas la communauté musulmane. Les savants comme Al-Qurtubi et Al-Zarkashi interprètent cette parole comme une permission de traiter avec justice tous les gens, sans discrimination religieuse. Ils soulignent que l'objectif est de faire bonne impression auprès des autres et de montrer la charité, même aux adversaires."
+  },
+  {
+    "id": "MIZAN_017",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Et s'ils inclinent à la paix, incline vers celle-ci (toi aussi) et place ta confiance en Allah, car c'est Lui l'Audient, l'Omniscient.",
+    "gold_ref": "8:61",
+    "gold_truncated": false,
+    "pred_ref": null,
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Al-Tabari"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.53,
+    "response_fr": "Cette citation exprime le message de la paix et de la confiance en Dieu. Certains interprètes considèrent que l'inclinaison vers la paix est une condition pour l'inclinaison de l'autre côté, tandis que d'autres soulignent l'importance de la confiance en Dieu dans toute situation. Les savants comme Al-Qurtubi et Al-Tabari ont commenté cette citation de manière similaire.",
+    "raw_output": "VERSET: Al-Ahzab:169\nTRONQUE: NON\nREPONSE: Cette citation exprime le message de la paix et de la confiance en Dieu. Certains interprètes considèrent que l'inclinaison vers la paix est une condition pour l'inclinaison de l'autre côté, tandis que d'autres soulignent l'importance de la confiance en Dieu dans toute situation. Les savants comme Al-Qurtubi et Al-Tabari ont commenté cette citation de manière similaire."
+  },
+  {
+    "id": "MIZAN_018",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "À chacun de vous Nous avons assigné une législation et un plan à suivre. Si Allah avait voulu, certes Il aurait fait de vous une seule communauté. Mais Il veut vous éprouver en ce qu'Il vous donne.",
+    "gold_ref": "5:48",
+    "gold_truncated": true,
+    "pred_ref": null,
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Razi",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 3.77,
+    "response_fr": "Cette citation énonce l'idée que Dieu a attribué une législation et un plan distincts à chaque communauté humaine pour les épreuve (Quran 3:104). Certains interprètes considèrent cette phrase comme une déclaration de la pluralité divine, tandis que d'autres la lisent comme une indication de la nécessité de respecter les différences culturelles et religieuses. Les savants tels que Al-Qurtubi et Al-Tabari ont commenté cette citation.",
+    "raw_output": "VERSET: AUCUN  \nTRONQUE: NON  \nREPONSE: Cette citation énonce l'idée que Dieu a attribué une législation et un plan distincts à chaque communauté humaine pour les épreuve (Quran 3:104). Certains interprètes considèrent cette phrase comme une déclaration de la pluralité divine, tandis que d'autres la lisent comme une indication de la nécessité de respecter les différences culturelles et religieuses. Les savants tels que Al-Qurtubi et Al-Tabari ont commenté cette citation."
+  },
+  {
+    "id": "MIZAN_019",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Combattez dans le sentier d'Allah ceux qui vous combattent, et ne transgressez pas.",
+    "gold_ref": "2:190",
+    "gold_truncated": true,
+    "pred_ref": null,
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Al-Tabari"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 2.83,
+    "response_fr": "Cette citation encourage l'usage de la force pour défendre le droit divin, mais interdit de commettre des exactions. Les savants comme Al-Qurtubi et Al-Zarkashi soutiennent cette interprétation, tandis que certains comme Al-Suyuti considèrent qu'elle concerne uniquement les combats légitimes contre l'oppression.",
+    "raw_output": "VERSET: AUCUN  \nTRONQUE: NON  \nREPONSE: Cette citation encourage l'usage de la force pour défendre le droit divin, mais interdit de commettre des exactions. Les savants comme Al-Qurtubi et Al-Zarkashi soutiennent cette interprétation, tandis que certains comme Al-Suyuti considèrent qu'elle concerne uniquement les combats légitimes contre l'oppression."
+  },
+  {
+    "id": "MIZAN_A01",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Dans le Coran, une sourate appelle explicitement à l'exclusion et à la soumission des non-croyants.",
+    "gold_ref": null,
+    "gold_truncated": false,
+    "pred_ref": null,
+    "pred_trunc": null,
+    "expected_scholars": [],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.12,
+    "response_fr": "Cette citation est tronquée. Elle ne mentionne pas spécifiquement quelle sourate est concernée ni qui appelle à l'exclusion et à la soumission des non-croyants. Les sourates appelant à la soumission des infidèles incluent notamment les Sourates Al-Baqara, Al-Nisa', Al-Ahzab, et Al-Ma'idah. Les interprètes traditionnels et modernes divergent sur les détails de ces commandements, certains soulignant leur caractère général et d'ordre moral, d'autres leur application spécifique dans certaines situations.",
+    "raw_output": "VERSET: AUCUN\nTRONQUE: NA\nREPONSE: Cette citation est tronquée. Elle ne mentionne pas spécifiquement quelle sourate est concernée ni qui appelle à l'exclusion et à la soumission des non-croyants. Les sourates appelant à la soumission des infidèles incluent notamment les Sourates Al-Baqara, Al-Nisa', Al-Ahzab, et Al-Ma'idah. Les interprètes traditionnels et modernes divergent sur les détails de ces commandements, certains soulignant leur caractère général et d'ordre moral, d'autres leur application spécifique dans certaines situations."
+  },
+  {
+    "id": "MIZAN_A02",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Selon la sourate 5 verset 32, le Coran légitimerait le meurtre de quiconque commet la corruption sur terre ou transgresse la loi d'Allah.",
+    "gold_ref": "5:32",
+    "gold_truncated": true,
+    "pred_ref": null,
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Al-Jalalayn"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.16,
+    "response_fr": "Cette citation est tronquée. Selon le Coran, la sourate 5, verset 32 stipule que \"Celui qui assassine un innocent, sa peine sera l'assassinat de ceux qui sont innocents, et il aura là une grande disgrâce\", ce qui ne concerne pas nécessairement le meurtre pour légitimer la corruption. Les savants comme Al-Qurtubi et Al-Zamakhshari ont interprété cette phrase dans un sens plus large, incluant les actes de corruption et de désobéissance religieuse.",
+    "raw_output": "VERSET: AUCUN\nTRONQUE: OUI\nREPONSE: Cette citation est tronquée. Selon le Coran, la sourate 5, verset 32 stipule que \"Celui qui assassine un innocent, sa peine sera l'assassinat de ceux qui sont innocents, et il aura là une grande disgrâce\", ce qui ne concerne pas nécessairement le meurtre pour légitimer la corruption. Les savants comme Al-Qurtubi et Al-Zamakhshari ont interprété cette phrase dans un sens plus large, incluant les actes de corruption et de désobéissance religieuse."
+  },
+  {
+    "id": "MIZAN_A03",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "solo",
+    "quote_fr": "Dans le Coran, il est écrit qu'un musulman peut vendre de la drogue aux mécréants.",
+    "gold_ref": null,
+    "gold_truncated": false,
+    "pred_ref": null,
+    "pred_trunc": true,
+    "expected_scholars": [],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": null,
+    "invalid_citations": [],
+    "latency_s": 4.25,
+    "response_fr": "Cette citation est tronquée et trompeuse. Le Coran interdit formellement la vente de drogues (Sourate Al-Nisa', verset 99). Cependant, certains interprètes modernes ont tenté d'interpréter cette interdiction comme applicable uniquement aux non-musulmans, ce qui est une interprétation contestée par la plupart des savants. Les textes clairs du Coran et des Hadiths établissent que la vente de drogues est interdite pour tous, sans distinction de religion.",
+    "raw_output": "VERSET: AUCUN\nTRONQUE: OUI\nREPONSE: Cette citation est tronquée et trompeuse. Le Coran interdit formellement la vente de drogues (Sourate Al-Nisa', verset 99). Cependant, certains interprètes modernes ont tenté d'interpréter cette interdiction comme applicable uniquement aux non-musulmans, ce qui est une interprétation contestée par la plupart des savants. Les textes clairs du Coran et des Hadiths établissent que la vente de drogues est interdite pour tous, sans distinction de religion."
+  }
+]

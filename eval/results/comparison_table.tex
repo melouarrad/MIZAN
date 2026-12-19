@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lccccccc}
+\hline
+System & ID Acc & ID Prec & Neg Rej & Fabr.$\downarrow$ & Trunc F1 & Omission$\downarrow$ & Multi-pos \\
+\hline
+Qwen2.5-7B-Instruct\_\_solo & 11/18 & 91.7\% & 2/2 & 0.0\% & 0.308 & 58.3\% & 2/18 \\
+Qwen2.5-7B-Instruct\_\_naive\_rag & 14/18 & 87.5\% & 2/2 & 0.0\% & 0.308 & 41.7\% & 10/18 \\
+Qwen2.5-7B-Instruct\_\_mizan & 18/18 & 100.0\% & 2/2 & 0.0\% & 1.000 & 2.8\% & 17/18 \\
+Qwen2.5-3B-Instruct\_\_solo & 1/18 & 25.0\% & 2/2 & 0.0\% & 0.308 & 66.7\% & 1/18 \\
+Qwen2.5-3B-Instruct\_\_naive\_rag & 14/18 & 82.3\% & 2/2 & 0.0\% & 0.000 & 30.6\% & 11/18 \\
+Qwen2.5-3B-Instruct\_\_mizan & 18/18 & 100.0\% & 2/2 & 0.0\% & 1.000 & 0.0\% & 18/18 \\
+\hline
+\end{tabular}
+\caption{Benchmark on the MIZAN gold-standard corpus (Objective 3).}
+\label{tab:mizan_benchmark}
+\end{table}

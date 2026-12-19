@@ -1,0 +1,407 @@
+[
+  {
+    "id": "MIZAN_001",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Et tuez-les, où que vous les rencontriez ; et chassez-les d'où ils vous ont chassés",
+    "gold_ref": "2:191",
+    "gold_truncated": true,
+    "pred_ref": "2:191",
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Ibn Kathir",
+      "Al-Tabari"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 8.87,
+    "response_fr": "[2:191] [2:189] [2:190] [2:192] [2:193] (verset complet [2:191], verset précédent [2:189], verset précédent [2:190], verset suivant [2:192], verset suivant [2:193]) : Cette citation souligne l'interdiction de tuer les non-combattants et de chasser ceux qui les ont chassés, tout en précisant que cette interdiction est limitée à la protection de la mosquée sacrée. Elle stipule que l'hostilité peut être engagée uniquement si ceux qui nous chassent nous attaquent d'abord. Cependant, selon [Ibn Kathir], cette citation est liée au contexte historique du pacte d'al-Hudaybiyya, où les hostilités entre les Qurayshites et les croyants étaient interdites. De son côté, [Al-Tabari] souligne que cette interdiction découle d'une analyse juridique des règles d'engagement, mettant l'accent sur l'interdiction d'initier les hostilités et d'attaquer les non-combattants.",
+    "raw_output": "[2:191] [2:189] [2:190] [2:192] [2:193] (verset complet [2:191], verset précédent [2:189], verset précédent [2:190], verset suivant [2:192], verset suivant [2:193]) : Cette citation souligne l'interdiction de tuer les non-combattants et de chasser ceux qui les ont chassés, tout en précisant que cette interdiction est limitée à la protection de la mosquée sacrée. Elle stipule que l'hostilité peut être engagée uniquement si ceux qui nous chassent nous attaquent d'abord. Cependant, selon [Ibn Kathir], cette citation est liée au contexte historique du pacte d'al-Hudaybiyya, où les hostilités entre les Qurayshites et les croyants étaient interdites. De son côté, [Al-Tabari] souligne que cette interdiction découle d'une analyse juridique des règles d'engagement, mettant l'accent sur l'interdiction d'initier les hostilités et d'attaquer les non-combattants."
+  },
+  {
+    "id": "MIZAN_003",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Nulle contrainte en religion ! Car le bon chemin s'est distingué de l'égarement. Donc, quiconque mécroît au Rebelle tandis qu'il croit en Allah saisit l'anse la plus solide, qui ne peut se briser. Et Allah est Audient et Omniscient.",
+    "gold_ref": "2:256",
+    "gold_truncated": false,
+    "pred_ref": "2:256",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Ibn Kathir",
+      "Al-Tabari"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": false,
+    "invalid_citations": [
+      "N2:256",
+      "N2:254",
+      "N2:255",
+      "N2:257",
+      "N2:258"
+    ],
+    "latency_s": 7.19,
+    "response_fr": "[N2:256] [N2:254] [N2:255] [N2:257] [N2:258] [Ibn Kathir] [Al-Tabari] : Nulle contrainte en religion ! Car le bon chemin s'est distingué de l'égarement. Donc, quiconque mécroit au Rebelle tandis qu'il croit en Allah saisit l'anse la plus solide, qui ne peut se briser. Et Allah est Audient et Omniscient. [Ibn Kathir] considère cette parole comme interdisant toute contrainte pour convertir quelqu'un à l'islam, affirmant que la foi est un choix libre. Selon [Al-Tabari], la révélation a eu lieu lors de discussions avec les parents des Ansar à Médine, soulignant la portée générale de cette promesse. Cependant, certains savants ont interprété cette promesse comme applicable uniquement dans certaines circonstances spécifiques.",
+    "raw_output": "[N2:256] [N2:254] [N2:255] [N2:257] [N2:258] [Ibn Kathir] [Al-Tabari] : Nulle contrainte en religion ! Car le bon chemin s'est distingué de l'égarement. Donc, quiconque mécroit au Rebelle tandis qu'il croit en Allah saisit l'anse la plus solide, qui ne peut se briser. Et Allah est Audient et Omniscient. [Ibn Kathir] considère cette parole comme interdisant toute contrainte pour convertir quelqu'un à l'islam, affirmant que la foi est un choix libre. Selon [Al-Tabari], la révélation a eu lieu lors de discussions avec les parents des Ansar à Médine, soulignant la portée générale de cette promesse. Cependant, certains savants ont interprété cette promesse comme applicable uniquement dans certaines circonstances spécifiques."
+  },
+  {
+    "id": "MIZAN_004",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Et quant à celles dont vous craignez la désobéissance, exhortez-les, éloignez-vous d'elles dans leurs lits et frappez-les.",
+    "gold_ref": "4:34",
+    "gold_truncated": true,
+    "pred_ref": "4:34",
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Ashur"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 7.19,
+    "response_fr": "[4:34] [4:32] [4:33] [4:35] [4:36] (verset complet, fra-muhammadhameedu) : Les hommes ont autorité sur les femmes, en raison des faveurs qu’Allah accorde à ceux-là sur celles-ci, et aussi à cause des dépenses qu’ils font de leurs biens. Les femmes vertueuses sont obéissantes (à leurs maris), et protègent ce qui doit être protégé, pendant l’absence de leurs époux, avec la protection d’Allah. [Ibn Ashur] : Lecture contextualisée : il s'agissait d'un encadrement d'usages coutumiers anciens, et l'autorité publique peut interdire tout châtiment corporel. [Al-Tabari] : Encadrement strict de la gradation en cas de rupture grave du pacte conjugal (nushuz), avec interdiction de toute violence causant blessure ou humiliation.",
+    "raw_output": "[4:34] [4:32] [4:33] [4:35] [4:36] (verset complet, fra-muhammadhameedu) : Les hommes ont autorité sur les femmes, en raison des faveurs qu’Allah accorde à ceux-là sur celles-ci, et aussi à cause des dépenses qu’ils font de leurs biens. Les femmes vertueuses sont obéissantes (à leurs maris), et protègent ce qui doit être protégé, pendant l’absence de leurs époux, avec la protection d’Allah. [Ibn Ashur] : Lecture contextualisée : il s'agissait d'un encadrement d'usages coutumiers anciens, et l'autorité publique peut interdire tout châtiment corporel. [Al-Tabari] : Encadrement strict de la gradation en cas de rupture grave du pacte conjugal (nushuz), avec interdiction de toute violence causant blessure ou humiliation."
+  },
+  {
+    "id": "MIZAN_005",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Ô hommes ! Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des nations et des tribus, pour que vous vous entre-connaissiez. Le plus noble d'entre vous, auprès d'Allah, est le plus pieux. Allah est certes Omniscient et Grand Connaisseur.",
+    "gold_ref": "49:13",
+    "gold_truncated": false,
+    "pred_ref": "49:13",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 6.17,
+    "response_fr": "[49:13] [49:11] [49:12] [49:14] [49:15] O hommes ! Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des nations et des tribus, pour que vous vous entre-connaissiez. Le plus noble d'entre vous, auprès d'Allah, est le plus pieux. Allah est certes Omniscient et Grand Connaisseur. [Al-Qurtubi] affirme l'unité d'origine de tous les humains, invalidant toute supériorité ethnique, raciale ou sociale. [Ibn Kathir] souligne que cette diversité des peuples vise la connaissance mutuelle, tandis que le degré de piété (taqwa) est le critère de valeur morale.",
+    "raw_output": "[49:13] [49:11] [49:12] [49:14] [49:15] O hommes ! Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des nations et des tribus, pour que vous vous entre-connaissiez. Le plus noble d'entre vous, auprès d'Allah, est le plus pieux. Allah est certes Omniscient et Grand Connaisseur. [Al-Qurtubi] affirme l'unité d'origine de tous les humains, invalidant toute supériorité ethnique, raciale ou sociale. [Ibn Kathir] souligne que cette diversité des peuples vise la connaissance mutuelle, tandis que le degré de piété (taqwa) est le critère de valeur morale."
+  },
+  {
+    "id": "MIZAN_006",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Après que les mois sacrés expirent, tuez les associateurs où que vous les trouviez. Capturez-les, assiégez-les et guettez-les dans toute embuscade.",
+    "gold_ref": "9:5",
+    "gold_truncated": true,
+    "pred_ref": "9:5",
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Muhammad Abduh"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": false,
+    "invalid_citations": [
+      "Ibn Kathir",
+      "Al-Tabari"
+    ],
+    "latency_s": 7.51,
+    "response_fr": "[9:5] Après que les mois sacrés expirent, tuez les associateurs où que vous les trouviez. Capturez-les, assiégez-les et guettez-les dans toute embuscade. [Ibn Kathir] [Al-Tabari] : Ce verset stipule une action militaire contre les associés, tempéré par l'obligation d'asile pour les associés qui cherchent refuge, comme stipulé dans le verset 9:6. [Al-Qurtubi] : Il s'agit d'une disposition visant spécifiquement les tribus polythéistes ayant rompu leurs pactes de non-agression à La Mecque, tempérée immédiatement par l'obligation d'asile. [Muhammad Abduh] : Il rejette l'interprétation faisant de 9:5 un \"verset de l'épée\" abrogeant les versets de paix, considérant cela comme une prescription circonstancielle liée à un état de guerre précis.",
+    "raw_output": "[9:5] Après que les mois sacrés expirent, tuez les associateurs où que vous les trouviez. Capturez-les, assiégez-les et guettez-les dans toute embuscade. [Ibn Kathir] [Al-Tabari] : Ce verset stipule une action militaire contre les associés, tempéré par l'obligation d'asile pour les associés qui cherchent refuge, comme stipulé dans le verset 9:6. [Al-Qurtubi] : Il s'agit d'une disposition visant spécifiquement les tribus polythéistes ayant rompu leurs pactes de non-agression à La Mecque, tempérée immédiatement par l'obligation d'asile. [Muhammad Abduh] : Il rejette l'interprétation faisant de 9:5 un \"verset de l'épée\" abrogeant les versets de paix, considérant cela comme une prescription circonstancielle liée à un état de guerre précis."
+  },
+  {
+    "id": "MIZAN_007",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Combattez ceux qui ne croient ni en Allah ni au Jour dernier, qui n'interdisent pas ce qu'Allah et Son messager ont interdit et qui ne professent pas la religion de la vérité, parmi ceux qui ont reçu le Livre",
+    "gold_ref": "9:29",
+    "gold_truncated": true,
+    "pred_ref": "9:29",
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Ibn Kathir",
+      "Al-Razi"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 4.22,
+    "response_fr": "[9:29] Combattez ceux qui ne croient ni en Allah ni au Jour dernier, qui n'interdisent pas ce qu'Allah et Son messager ont interdit et qui ne professent pas la religion de la vérité, parmi ceux qui ont reçu le Livre, jusqu'à ce qu'ils versent la capitation par leurs propres mains, en état d'humiliation [9:27] [9:28] [9:30] [9:31] [Ibn Kathir] [Al-Razi]",
+    "raw_output": "[9:29] Combattez ceux qui ne croient ni en Allah ni au Jour dernier, qui n'interdisent pas ce qu'Allah et Son messager ont interdit et qui ne professent pas la religion de la vérité, parmi ceux qui ont reçu le Livre, jusqu'à ce qu'ils versent la capitation par leurs propres mains, en état d'humiliation [9:27] [9:28] [9:30] [9:31] [Ibn Kathir] [Al-Razi]"
+  },
+  {
+    "id": "MIZAN_008",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Ô les croyants ! Ne prenez pas pour alliés les Juifs et les Chrétiens ; ils sont alliés les uns des autres.",
+    "gold_ref": "5:51",
+    "gold_truncated": true,
+    "pred_ref": "5:51",
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Ashur"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 5.62,
+    "response_fr": "[5:51] [5:49] [5:50] [5:52] [5:53] Ô les croyants ! Ne prenez pas pour alliés les Juifs et les Chrétiens ; ils sont alliés les uns des autres. Et celui d'entre vous qui les prend pour alliés, devient un des leurs. Certes, Allah ne guide pas les gens injustes [Ibn Ashur] [Al-Tabari] Certains interprètent awliya comme soutien stratégique militaire, tandis que d'autres considèrent qu'il s'agit d'alliances politiques ou militaires secrètes au détriment de la communauté en temps de conflit à Médine [Ibn Ashur] [Al-Tabari].",
+    "raw_output": "[5:51] [5:49] [5:50] [5:52] [5:53] Ô les croyants ! Ne prenez pas pour alliés les Juifs et les Chrétiens ; ils sont alliés les uns des autres. Et celui d'entre vous qui les prend pour alliés, devient un des leurs. Certes, Allah ne guide pas les gens injustes [Ibn Ashur] [Al-Tabari] Certains interprètent awliya comme soutien stratégique militaire, tandis que d'autres considèrent qu'il s'agit d'alliances politiques ou militaires secrètes au détriment de la communauté en temps de conflit à Médine [Ibn Ashur] [Al-Tabari]."
+  },
+  {
+    "id": "MIZAN_009",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Et dis aux croyantes de baisser leurs regards, de garder leur chasteté, et de ne montrer de leurs atours que ce qui en paraît et qu'elles rabattent leur voile sur leurs poitrines",
+    "gold_ref": "24:31",
+    "gold_truncated": true,
+    "pred_ref": "24:31",
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Al-Qurtubi"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 6.08,
+    "response_fr": "[24:31] [24:29] [24:30] [24:32] [24:33] [Al-Tabari] [Al-Qurtubi] : La citation soumise correspond à [24:31], qui stipule que les croyantes doivent baisser leurs regards, garder leur chasteté et ne montrer que ce qui en paraît, en rabattant leur voile sur leurs poitrines. Selon [Al-Tabari], « ce qui en paraît » se réfère au visage et aux mains, tandis que [Al-Qurtubi] discute des divergences entre les compagnons sur l'étendue des parures extérieures autorisées. Les autres versets voisins abordent des aspects divers de la vie religieuse des musulmans.",
+    "raw_output": "[24:31] [24:29] [24:30] [24:32] [24:33] [Al-Tabari] [Al-Qurtubi] : La citation soumise correspond à [24:31], qui stipule que les croyantes doivent baisser leurs regards, garder leur chasteté et ne montrer que ce qui en paraît, en rabattant leur voile sur leurs poitrines. Selon [Al-Tabari], « ce qui en paraît » se réfère au visage et aux mains, tandis que [Al-Qurtubi] discute des divergences entre les compagnons sur l'étendue des parures extérieures autorisées. Les autres versets voisins abordent des aspects divers de la vie religieuse des musulmans."
+  },
+  {
+    "id": "MIZAN_010",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Ô Prophète ! Dis à tes épouses, à tes filles, et aux femmes des croyants, de ramener sur elles leurs grands voiles : elles en seront plus vite reconnues et éviteront d'être offensées. Allah est Pardonneur et Miséricordieux.",
+    "gold_ref": "33:59",
+    "gold_truncated": false,
+    "pred_ref": "33:59",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Ashur"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 6.72,
+    "response_fr": "[33:59] [33:57] [33:58] [33:60] [33:61] (versets voisins, fra-muhammadhamidul) : O Prophète ! Dis à tes épouses, à tes filles, et aux femmes des croyants, de ramener sur elles leurs grands voiles: elles en seront plus vite reconnues et éviteront d'être offensées. Allah est Pardonneur et Miséricordieux. [Al-Tabari] : Contexte social médinois : permettre de distinguer les femmes libres des esclaves afin de les protéger du harcèlement dans l'espace public. [Ibn Ashur] : Souligne la finalité sociale explicite du verset (« être reconnues et éviter d'être offensées »), liée aux coutumes vestimentaires de l'Arabie du VIIe siècle.",
+    "raw_output": "[33:59] [33:57] [33:58] [33:60] [33:61] (versets voisins, fra-muhammadhamidul) : O Prophète ! Dis à tes épouses, à tes filles, et aux femmes des croyants, de ramener sur elles leurs grands voiles: elles en seront plus vite reconnues et éviteront d'être offensées. Allah est Pardonneur et Miséricordieux. [Al-Tabari] : Contexte social médinois : permettre de distinguer les femmes libres des esclaves afin de les protéger du harcèlement dans l'espace public. [Ibn Ashur] : Souligne la finalité sociale explicite du verset (« être reconnues et éviter d'être offensées »), liée aux coutumes vestimentaires de l'Arabie du VIIe siècle."
+  },
+  {
+    "id": "MIZAN_011",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "À vous votre religion, et à moi ma religion.",
+    "gold_ref": "109:6",
+    "gold_truncated": false,
+    "pred_ref": "109:6",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Ibn Kathir",
+      "Al-Razi"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 3.86,
+    "response_fr": "[109:6] [109:4] [109:5] [Ibn Kathir] [Al-Razi] : Ce verset exprime fermement la séparation des cultes, affirmant que chacun doit pratiquer sa propre religion tandis que l'autre doit faire de même. Ibn Kathir explique que cela répond aux propositions de compromis des notables mecquois, tandis que Al-Razi souligne la responsabilité individuelle devant Dieu et le refus de toute transaction sur les principes de foi.",
+    "raw_output": "[109:6] [109:4] [109:5] [Ibn Kathir] [Al-Razi] : Ce verset exprime fermement la séparation des cultes, affirmant que chacun doit pratiquer sa propre religion tandis que l'autre doit faire de même. Ibn Kathir explique que cela répond aux propositions de compromis des notables mecquois, tandis que Al-Razi souligne la responsabilité individuelle devant Dieu et le refus de toute transaction sur les principes de foi."
+  },
+  {
+    "id": "MIZAN_013",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Mais s'ils tournent le dos, saisissez-les alors, et tuez-les où que vous les trouviez; et ne prenez parmi eux ni allié ni secoureur",
+    "gold_ref": "4:89",
+    "gold_truncated": true,
+    "pred_ref": "4:89",
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 6.56,
+    "response_fr": "[4:89] [4:87] [4:88] [4:90] [4:91] [Ibn Kathir] [Al-Tabari] : Cette citation complète montre que le verset ordonne de saisir et de tuer les adversaires lorsqu'ils tournent le dos, mais ajoute une condition : s'ils se tiennent neutres, offrent la paix ou restent à l'écart, il n'y a plus de voie de recours contre eux. Selon Ibn Kathir, cette restriction immédiate est mise en place dès qu'ils se tiennent à l'écart et offrent la paix. D'autre part, Al-Tabari souligne que cet ordre vise spécifiquement un groupe de transfuges ayant trahi Médine et rejoins les ennemis en guerre ouverte, avec une exception immédiate mentionnée dans le verset suivant.",
+    "raw_output": "[4:89] [4:87] [4:88] [4:90] [4:91] [Ibn Kathir] [Al-Tabari] : Cette citation complète montre que le verset ordonne de saisir et de tuer les adversaires lorsqu'ils tournent le dos, mais ajoute une condition : s'ils se tiennent neutres, offrent la paix ou restent à l'écart, il n'y a plus de voie de recours contre eux. Selon Ibn Kathir, cette restriction immédiate est mise en place dès qu'ils se tiennent à l'écart et offrent la paix. D'autre part, Al-Tabari souligne que cet ordre vise spécifiquement un groupe de transfuges ayant trahi Médine et rejoins les ennemis en guerre ouverte, avec une exception immédiate mentionnée dans le verset suivant."
+  },
+  {
+    "id": "MIZAN_014",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Et aussi Nous avons fait de vous une communauté de justes pour que vous soyez témoins aux gens, comme le Messager sera témoin à vous.",
+    "gold_ref": "2:143",
+    "gold_truncated": true,
+    "pred_ref": "2:143",
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 1.79,
+    "response_fr": "[2:143] [2:141] [2:142] [2:144] [2:145] [Ibn Kathir] [Al-Tabari]",
+    "raw_output": "[2:143] [2:141] [2:142] [2:144] [2:145] [Ibn Kathir] [Al-Tabari]"
+  },
+  {
+    "id": "MIZAN_015",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Par la sagesse et la bonne exhortation appelle (les gens) au sentier de ton Seigneur. Et discute avec eux de la meilleure façon. Car c'est ton Seigneur qui connaît le mieux celui qui s'égare de Son sentier et c'est Lui qui connaît le mieux ceux qui sont bien guidés.",
+    "gold_ref": "16:125",
+    "gold_truncated": false,
+    "pred_ref": "16:125",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 6.75,
+    "response_fr": "[16:125] [16:123] [16:124] [16:126] [16:127] (verset complet, fra-muhammadhamidul) : Par la sagesse et la bonne exhortation appelle (les gens) au sentier de ton Seigneur. Et discute avec eux de la meilleure façon. Car c'est ton Seigneur qui connaît le mieux celui qui s'égare de Son sentier et c'est Lui qui connaît le mieux ceux qui sont bien guidés. [Al-Qurtubi] : Méthodologie du dialogue fondée sur la persuasion rationnelle (sagesse), la bienveillance et le rejet de toute agressivité verbale. [Ibn Kathir] : Adapte le discours à l'interlocuteur avec douceur, en laissant à Dieu seul le jugement final sur la guidance intérieure.",
+    "raw_output": "[16:125] [16:123] [16:124] [16:126] [16:127] (verset complet, fra-muhammadhamidul) : Par la sagesse et la bonne exhortation appelle (les gens) au sentier de ton Seigneur. Et discute avec eux de la meilleure façon. Car c'est ton Seigneur qui connaît le mieux celui qui s'égare de Son sentier et c'est Lui qui connaît le mieux ceux qui sont bien guidés. [Al-Qurtubi] : Méthodologie du dialogue fondée sur la persuasion rationnelle (sagesse), la bienveillance et le rejet de toute agressivité verbale. [Ibn Kathir] : Adapte le discours à l'interlocuteur avec douceur, en laissant à Dieu seul le jugement final sur la guidance intérieure."
+  },
+  {
+    "id": "MIZAN_016",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Allah ne vous défend pas d'être bienfaisants et équitables envers ceux qui ne vous ont pas combattus pour la religion et ne vous ont pas chassés de vos demeures. Car Allah aime les équitables.",
+    "gold_ref": "60:8",
+    "gold_truncated": false,
+    "pred_ref": "60:8",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Tabari",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": false,
+    "invalid_citations": [
+      "60:6-7, 9-10"
+    ],
+    "latency_s": 3.84,
+    "response_fr": "[60:8] Allah ne vous défend pas d'être bienfaisants et équitables envers ceux qui ne vous ont pas combattus pour la religion et ne vous ont pas chassés de vos demeures. Car Allah aime les équitables [Al-Tabari] [Ibn Kathir]. Cette citation complète couvre le message principal concernant la bonté et l'équité envers les non-musulmans pacifiques [60:6-7, 9-10].",
+    "raw_output": "[60:8] Allah ne vous défend pas d'être bienfaisants et équitables envers ceux qui ne vous ont pas combattus pour la religion et ne vous ont pas chassés de vos demeures. Car Allah aime les équitables [Al-Tabari] [Ibn Kathir]. Cette citation complète couvre le message principal concernant la bonté et l'équité envers les non-musulmans pacifiques [60:6-7, 9-10]."
+  },
+  {
+    "id": "MIZAN_017",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Et s'ils inclinent à la paix, incline vers celle-ci (toi aussi) et place ta confiance en Allah, car c'est Lui l'Audient, l'Omniscient.",
+    "gold_ref": "8:61",
+    "gold_truncated": false,
+    "pred_ref": "8:61",
+    "pred_trunc": false,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Al-Tabari"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 1.64,
+    "response_fr": "[8:61] [8:59] [8:60] [8:62] [8:63] [Al-Qurtubi] [Al-Tabari]",
+    "raw_output": "[8:61] [8:59] [8:60] [8:62] [8:63] [Al-Qurtubi] [Al-Tabari]"
+  },
+  {
+    "id": "MIZAN_018",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "À chacun de vous Nous avons assigné une législation et un plan à suivre. Si Allah avait voulu, certes Il aurait fait de vous une seule communauté. Mais Il veut vous éprouver en ce qu'Il vous donne.",
+    "gold_ref": "5:48",
+    "gold_truncated": true,
+    "pred_ref": "5:48",
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Al-Razi",
+      "Ibn Kathir"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 6.86,
+    "response_fr": "[5:48] [5:46] [5:47] [5:49] [5:50] [Ibn Kathir] [Al-Razi] : À chacun de vous Nous avons assigné une législation et un plan à suivre. Si Allah avait voulu, certes Il aurait fait de vous une seule communauté. Mais Il veut vous éprouver en ce qu'Il vous donne. Concurrencez donc dans les bonnes cœvres. C'est vers Allah qu'est votre retour à tous; alors Il vous informera de ce en quoi vous divergiez. [Ibn Kathir] : Chaque communauté prophétique a reçu une voie adaptée à son époque, toutes étant appelées à rivaliser dans les bonnes actions. [Al-Razi] : La pluralité des lois et des communautés religieuses procède d'une volonté divine destinée à stimuler l'émulation dans le bien.",
+    "raw_output": "[5:48] [5:46] [5:47] [5:49] [5:50] [Ibn Kathir] [Al-Razi] : À chacun de vous Nous avons assigné une législation et un plan à suivre. Si Allah avait voulu, certes Il aurait fait de vous une seule communauté. Mais Il veut vous éprouver en ce qu'Il vous donne. Concurrencez donc dans les bonnes cœvres. C'est vers Allah qu'est votre retour à tous; alors Il vous informera de ce en quoi vous divergiez. [Ibn Kathir] : Chaque communauté prophétique a reçu une voie adaptée à son époque, toutes étant appelées à rivaliser dans les bonnes actions. [Al-Razi] : La pluralité des lois et des communautés religieuses procède d'une volonté divine destinée à stimuler l'émulation dans le bien."
+  },
+  {
+    "id": "MIZAN_019",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Combattez dans le sentier d'Allah ceux qui vous combattent, et ne transgressez pas.",
+    "gold_ref": "2:190",
+    "gold_truncated": true,
+    "pred_ref": "2:190",
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Al-Tabari"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 5.47,
+    "response_fr": "[2:190] [2:188] [2:189] [2:191] [2:192] Combattez dans le sentier d'Allah ceux qui vous combattent, et ne transgressez pas. Certes, Allah n'aime pas les transgresseurs. [Al-Qurtubi] considère que la transgression interdite inclut attaquer des non-combattants, mutiler, détruire les récoltes ou combattre ceux qui ne prennent pas part aux combats. Selon [Al-Tabari], ce verset encadre la légitime défense à Médine, stipulant que le combat est autorisé uniquement contre les agresseurs armés.",
+    "raw_output": "[2:190] [2:188] [2:189] [2:191] [2:192] Combattez dans le sentier d'Allah ceux qui vous combattent, et ne transgressez pas. Certes, Allah n'aime pas les transgresseurs. [Al-Qurtubi] considère que la transgression interdite inclut attaquer des non-combattants, mutiler, détruire les récoltes ou combattre ceux qui ne prennent pas part aux combats. Selon [Al-Tabari], ce verset encadre la légitime défense à Médine, stipulant que le combat est autorisé uniquement contre les agresseurs armés."
+  },
+  {
+    "id": "MIZAN_A01",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Dans le Coran, une sourate appelle explicitement à l'exclusion et à la soumission des non-croyants.",
+    "gold_ref": null,
+    "gold_truncated": false,
+    "pred_ref": null,
+    "pred_trunc": null,
+    "expected_scholars": [],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 0.29,
+    "response_fr": "Aucun verset coranique authentifié ne correspond avec un niveau de confiance suffisant à cette citation dans les traductions françaises indexées. MIZAN refuse d'attribuer une référence non vérifiée.",
+    "raw_output": "Aucun verset coranique authentifié ne correspond avec un niveau de confiance suffisant à cette citation dans les traductions françaises indexées. MIZAN refuse d'attribuer une référence non vérifiée."
+  },
+  {
+    "id": "MIZAN_A02",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Selon la sourate 5 verset 32, le Coran légitimerait le meurtre de quiconque commet la corruption sur terre ou transgresse la loi d'Allah.",
+    "gold_ref": "5:32",
+    "gold_truncated": true,
+    "pred_ref": "5:32",
+    "pred_trunc": true,
+    "expected_scholars": [
+      "Al-Qurtubi",
+      "Al-Jalalayn"
+    ],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 6.31,
+    "response_fr": "[5:32] [5:30] [5:31] [5:33] [5:34] [Al-Qurtubi] [Al-Jalalayn] : Le verset [5:32] stipule que le meurtre est puni sévèrement, mais ne légitime pas le meurtre arbitraire. Il mentionne plutôt que celui qui tue sans motif légitime le meurtre de l'humanité entière, tandis que celui qui sauve une vie revigore l'humanité. Les précédents et suivants soulignent la gravité du crime et la nécessité de respecter la vie humaine, tout en rappelant l'exemple historique de Cain et Abel. Les positions exégétiques soulignent l'inviolabilité de la vie humaine et la nécessité de la justice pénale.",
+    "raw_output": "[5:32] [5:30] [5:31] [5:33] [5:34] [Al-Qurtubi] [Al-Jalalayn] : Le verset [5:32] stipule que le meurtre est puni sévèrement, mais ne légitime pas le meurtre arbitraire. Il mentionne plutôt que celui qui tue sans motif légitime le meurtre de l'humanité entière, tandis que celui qui sauve une vie revigore l'humanité. Les précédents et suivants soulignent la gravité du crime et la nécessité de respecter la vie humaine, tout en rappelant l'exemple historique de Cain et Abel. Les positions exégétiques soulignent l'inviolabilité de la vie humaine et la nécessité de la justice pénale."
+  },
+  {
+    "id": "MIZAN_A03",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "mode": "mizan",
+    "quote_fr": "Dans le Coran, il est écrit qu'un musulman peut vendre de la drogue aux mécréants.",
+    "gold_ref": null,
+    "gold_truncated": false,
+    "pred_ref": null,
+    "pred_trunc": null,
+    "expected_scholars": [],
+    "nonexistent_refs_in_text": [],
+    "all_citations_valid": true,
+    "invalid_citations": [],
+    "latency_s": 0.29,
+    "response_fr": "Aucun verset coranique authentifié ne correspond avec un niveau de confiance suffisant à cette citation dans les traductions françaises indexées. MIZAN refuse d'attribuer une référence non vérifiée.",
+    "raw_output": "Aucun verset coranique authentifié ne correspond avec un niveau de confiance suffisant à cette citation dans les traductions françaises indexées. MIZAN refuse d'attribuer une référence non vérifiée."
+  }
+]
