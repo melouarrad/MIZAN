@@ -9,3 +9,5 @@ data/cache/
 mizan_env/
 .venv/
 .env
+
+.gradio/
